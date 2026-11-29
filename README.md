@@ -384,7 +384,10 @@ La numeración R01–R25 clasifica retrospectivamente las revisiones documentale
 | 18/11/2026 | R26 | 10 | `a1f8e50` | Brian Rodriguez | docs: incorporar las solicitudes de cambio de Semana 10 | M `README.md` | Incorpora el flujo de cambios y CR-01 y CR-02. |
 | 18/11/2026 | R26 | 10 | `284edd2` | Brian Rodriguez | docs: incorporar los Working Agreements y el puño de cinco | M `README.md` | Incorpora WA-01 a WA-10, la evaluación simulada y su seguimiento. |
 | 18/11/2026 | R26 | Transversal (bitácora) | `793fdc4` | Brian Rodriguez | `docs: cerrar la revisión documental R26 en la bitácora` | M `README.md` | Sustituye las entradas provisionales con los commits de la revisión R26. |
-| 28/11/2026 | R27 | 2, 3, 5–10 (transversal) | `docs: alinear roles y presupuesto del equipo RYC` | Brian y Jeremy — autores del expediente | Un puesto por persona: César, PO sin honorarios; Jeremy, Developer D7; Brian, único Scrum Master SM | M `README.md`; sin archivos nuevos o eliminados | QA1 ejecuta T094/T096/T099; D7 prepara T103/T104. Se alinean roles, reuniones, comunicaciones, riesgos y capacidad. Se corrige el resumen de S2 a 444,8 h técnicas planificables. Las 160 h de SM se reservan solo para facilitación. Frente al plan publicado, las horas remuneradas pasan de 2.220 a 2.184 y el presupuesto de ₡24.542.150 a ₡24.036.150 antes de impuestos; se conservan alcance, puntos, esfuerzo y cinco sprints. |
+| 28/11/2026 | R27 | 2, 3, 5–10 (transversal) | `7b4d7c0` | Brian y Jeremy — autores del expediente | Un puesto por persona: César, PO sin honorarios; Jeremy, Developer D7; Brian, único Scrum Master SM | M `README.md`; sin archivos nuevos o eliminados | QA1 ejecuta T094/T096/T099; D7 prepara T103/T104. Se alinean roles, reuniones, comunicaciones, riesgos y capacidad. Se corrige el resumen de S2 a 444,8 h técnicas planificables. Las 160 h de SM se reservan solo para facilitación. Frente al plan publicado, las horas remuneradas pasan de 2.220 a 2.184 y el presupuesto de ₡24.542.150 a ₡24.036.150 antes de impuestos; se conservan alcance, puntos, esfuerzo y cinco sprints. |
+| 29/11/2026 | R28 | 6 | `docs: precisar pagos, facturación y acuerdos de RYC` | Jeremy Rodríguez Esquivel | Retiro de un ejemplo de clase | M `README.md` | Se retira de los supuestos de estimación el ejemplo parcial de clientes y agenda. |
+| 29/11/2026 | R29 | 3, 5 y 10 | `docs: precisar pagos, facturación y acuerdos de RYC` | Jeremy Rodríguez Esquivel | Moneda de pagos, revisión técnica y vigencia de acuerdos | M `README.md` | Se precisa cuándo usar SINPE Móvil o transferencia, quién revisa los cambios de código y desde qué sprint aplican los acuerdos en la simulación. |
+| 29/11/2026 | R30 | 3 y 5 | `docs: precisar pagos, facturación y acuerdos de RYC` | Jeremy Rodríguez Esquivel | Formulario fiscal y registro de pagos | M `README.md` | Se precisan los datos del receptor según Hacienda y dónde se registran el monto, el comprobante bancario, la factura y su entrega. Se actualizan T090 y el caso de comprobación. |
 
 ### Correcciones de la entrega del 05/11/2026
 
@@ -766,11 +769,13 @@ Pago separado: **Sin pagos confirmados**, **Pago parcial**, **Pago completo** o 
 | Orden \*               | Autorizada y fija; cliente, lugar, total y moneda de solo lectura.          |
 | Concepto \*            | Consultoría, anticipo o saldo, según orden.                                 |
 | Monto \*               | Monto común.                                                                |
-| Medio \*               | SINPE, efectivo o transferencia.                                            |
+| Medio \*               | SINPE Móvil solo en CRC. Transferencia bancaria o efectivo en la moneda de la orden.                                            |
 | Fecha/hora del pago \* | Real, no futura; America/Costa_Rica.                                        |
-| Referencia bancaria    | Obligatoria para SINPE/transferencia; 2–100.                                |
-| Comprobante            | Obligatorio para SINPE/transferencia; PDF/JPG/PNG, tipo real, máximo 5 MiB. |
+| Referencia bancaria    | Obligatoria para SINPE Móvil o transferencia; 2–100.                                |
+| Comprobante bancario   | Obligatorio para SINPE Móvil o transferencia; PDF/JPG/PNG, tipo real, máximo 5 MiB. |
 | Comentario             | Hasta 1000; visible para cliente autorizado y César.                        |
+
+El portal y Administración muestran la moneda de la orden. Para una orden en USD, se deshabilita SINPE Móvil. En una transferencia, la cuenta de destino y el importe recibido deben corresponder a la moneda de la orden. Las mismas reglas se comprueban al guardar un reporte y al registrar un pago recibido. El [Banco Central de Costa Rica](https://www.bccr.fi.cr/cr/es/sistema-de-pagos/servicios-sinpe/servicios-dirigidos-a-personas.html) exige una cuenta en colones para SINPE Móvil.
 
 #### Comunicación y seguimiento de los pagos
 
@@ -1142,19 +1147,19 @@ Listado sin resultados: **No hay registros para mostrar.** Subtotal sin confirma
 
 ###### Datos de facturación de la orden
 
-**Completar datos de facturación** precarga orden; **Enviar datos** deja a revisión de César para emisión externa. No exigir al registrarse ni al crear cliente sin facturación; validar obligatoriedad fiscal concreta.
+**Completar datos de facturación** abre los datos de la persona o empresa a cuyo nombre se emitirá la factura. Muestra la orden, su total y moneda en modo de solo lectura. Precarga los datos disponibles del receptor para confirmarlos o corregirlos en esa orden. El cliente autorizado puede usar **Enviar datos** para que César los revise. César también puede completarlos desde Administración, aunque el cliente no tenga cuenta. Se solicitan al preparar la factura, de forma independiente al registro de clientes y pagos.
 
-| Campo, en orden           | Regla                                                                       |
-| ------------------------- | --------------------------------------------------------------------------- |
-| Nombre/razón social \*    | 2–150.                                                                      |
-| Tipo de identificación    | Selector: física, jurídica, DIMEX, NITE u otra admitida por emisor externo. |
-| Identificación            | Hasta 30; requerida según tipo, conservar ceros iniciales.                  |
-| Correo para documentos    | Correo común, según entrega externa.                                        |
-| Provincia/cantón/distrito | Territorio común para dirección nacional.                                   |
-| Dirección detallada       | 10–500.                                                                     |
-| Información adicional     | Opcional, hasta 1000.                                                       |
+| Campo | Regla |
+| --- | --- |
+| Nombre o razón social | Obligatorio para la factura electrónica, de 3 a 100 caracteres. Usar el nombre de quien debe recibir la factura. |
+| Tipo y número de identificación | Obligatorios para la factura electrónica. Admitir cédula física, jurídica, DIMEX, NITE u otro tipo que admita el emisor para el comprobante. Validar el formato según el tipo y conservar el número como texto, hasta 20 caracteres. |
+| Correo para documentos | Requerido cuando el cliente solicita recibirlos por correo. Formato de correo válido, hasta 160 caracteres. |
+| Provincia, cantón y distrito | Requeridos para la factura electrónica si el receptor tiene domicilio en Costa Rica. Usar los selectores territoriales comunes. |
+| Dirección detallada | Requerida para el domicilio en Costa Rica, de 5 a 160 caracteres. Registrar la dirección de facturación del receptor, que puede ser distinta del lugar del servicio. Indicar el barrio si se dispone del dato y el facturador lo solicita. |
+| Actividad económica del receptor | Registrar el código confirmado cuando el facturador lo requiera para ese comprobante. |
+| Información adicional | Opcional, hasta 1000 caracteres. Puede incluir una referencia de compra indicada por el cliente. |
 
-No cambiar automáticamente razón social/identificación maestra. **DIMEX**: Documento de Identidad Migratorio para Extranjeros; **NITE**: Número de Identificación Tributaria Especial.
+César confirma los datos antes de emitir en el facturador externo. Las correcciones aplican a la orden y conservan la ficha general del cliente. **DIMEX**: Documento de Identidad Migratorio para Extranjeros. **NITE**: Número de Identificación Tributaria Especial. Referencias: [Anexos de Hacienda, versión 4.4](https://www.hacienda.go.cr/docs/ANEXOS_Y_ESTRUCTURAS_V4.4.pdf#page=22) y [Guía de Tico Factura](https://www.hacienda.go.cr/docs/GuiaEmisiondecomprobanteselectronicos.pdf#page=9).
 
 ###### Documentos y descargas del cliente
 
@@ -1300,13 +1305,19 @@ Listado: nombre, dirección, provincia/cantón/distrito, estado; **Editar/Desact
 
 ##### Cobros y documentos
 
-**César.** Pagos, Recibos y Documentos fiscales. Abrir orden muestra movimientos/archivos para confirmar, rechazar, adjuntar o registrar entregas. Reutilizar formularios desde atención con cliente/lugar/orden precargados.
+**César.** Pagos, Recibos y Documentos fiscales. La ficha muestra el total y la moneda acordados, el dinero confirmado y el saldo. Desde la misma orden se usan estas acciones, también cuando el cliente carece de cuenta:
+
+1. **Registrar pago recibido** guarda cuánto entró, en qué fecha y por qué medio. La moneda viene de la orden. Adjuntar el comprobante bancario cuando lo exige el medio.
+2. **Revisar datos de facturación** confirma a nombre de quién se emitirá la factura. César puede completar [los datos del receptor](#datos-de-facturación-de-la-orden) en la misma ficha.
+3. **Adjuntar documento fiscal** guarda el XML y el PDF de la factura ya emitida. Su total y moneda se cotejan con el XML. **Registrar entrega** deja constancia de cuándo y por qué medio se envió al cliente.
+
+Los formularios se reutilizan desde la atención con cliente, lugar y orden precargados.
 
 ###### Revisión de pagos recibidos
 
 Listado: fecha, cliente, sede, orden, concepto, medio, monto, referencia, estado, **Revisar**. Filtros estado (inicial Pendiente de revisión), cliente/sede/medio/fechas. Detalle: reporte, instrucciones, comprobante, verificaciones y saldo; origen Portal/WhatsApp/Registro de César, cliente/orden precargados desde atención.
 
-Para SINPE o transferencia, César comprueba el ingreso en la cuenta bancaria de RYC. Para efectivo, comprueba que recibió físicamente el dinero; no se exige referencia ni comprobante bancario. En todos los medios, solo la confirmación de César reduce el saldo.
+Para SINPE Móvil o transferencia, César comprueba el ingreso y su moneda en la cuenta bancaria de RYC según las [reglas de pago](#datos-del-reporte-de-pago). Para efectivo, comprueba que recibió físicamente el dinero; no se exige referencia ni comprobante bancario. En todos los medios, solo la confirmación de César reduce el saldo.
 
 - **Confirmar pago**: monto/fecha reales precargados; diferencias exigen motivo 2–1000 y **He comprobado que RYC recibió este dinero**, una vez.
 - **Rechazar reporte**: motivo 2–1000 junto al pago; comunicar resultado por canal acordado.
@@ -1388,10 +1399,11 @@ Documentar entradas, pasos y resultados esperados de estos casos; rotular **simu
 | [Agenda y cambios](#visitas-y-calendario)                                                    | Cambio solicitado conserva visita hasta decisión de César. Rechazar superposición con visita/bloqueo sin reservar horario.                                                                                                                                                                                                                                                      |
 | [Clientes](#clientes) y [catálogos](#catálogos)                                              | Registrar sin cuenta/correo. Desactivar conserva historial y bloquea uso nuevo; producto previo sigue visible.                                                                                                                                                                                                                                                                  |
 | [Cobro previo](#consultoría-y-aceptación-del-servicio)                                                  | San Carlos ₡0; fuera 100% confirmado y trabajo 50%, incluso al publicar directamente. San Carlos conserva importe cero; fuera se guarda el precio manual de César. La aceptación conserva monto, moneda, condiciones e instrucciones.                                                                                                                                                                                                                                |
-| [Pagos](#revisión-de-pagos-recibidos)                                                        | Repetir reporte/referencia no duplica dinero. Pendientes/rechazados no reducen saldo; efectivo confirmado sin cuenta sí. Deuda restante permite publicación.                                                                                                                                                                                                                    |
+| [Pagos](#revisión-de-pagos-recibidos)                                                        | Una orden en USD no admite SINPE Móvil y la transferencia debe coincidir con la moneda de la orden. Repetir reporte/referencia no duplica dinero. Pendientes/rechazados no reducen saldo; efectivo confirmado sin cuenta sí. Deuda restante permite publicación.                                                                                                                                                                                                                    |
 | [Servicios](#servicio-y-tratamiento-realizado)                                               | Rechazar tratamiento sin plaga/justificación preventiva y cantidades no positivas. Publicar tratamiento y recomendaciones reales, sin notas internas.                                                                                                                                                                                                                           |
 | [Historia anterior](#registro-de-servicios-anteriores)                                       | Lugar desconocido: **No registrado**; fecha desconocida: **Fecha no registrada**. No generar visita ni inventar datos.                                                                                                                                                                                                                                                          |
 | [Recibos](#recibos-no-fiscales) y [documentos fiscales](#documentos-fiscales-de-la-atención) | Rechazar tipo/tamaño inválido, extensión falsa, identificadores fiscales incompletos, respuesta XML de otra clave y entidades externas. Conservar el total original del XML hasta cinco decimales. Versionar recibo; conservar originales, notas y corregido enlazado al rechazado. Facturas/estado fiscal no alteran saldo. Admitir anticipos y documentos antes de finalizar. |
+| [Datos de facturación](#datos-de-facturación-de-la-orden) | Completar y revisar un receptor nacional para una orden con o sin cuenta. Exigir identificación y domicilio cuando correspondan, validar formatos y conservar el total, la moneda, el saldo y la ficha general. |
 | [Contacto público](#formulario-de-contacto-por-whatsapp)                                     | Sin cuenta en celular/computadora; preservar tildes, saltos y opcionales. Abrir/copiar no registra ni reserva; fallos ofrecen número/texto.                                                                                                                                                                                                                                     |
 | [Contacto administrativo](#registro-rápido-de-un-contacto)                                   | Guardar sin ficha/lugar completos; reutilizar referencia sin duplicar. Cotizar/programar exige cliente y ubicación comprobados.                                                                                                                                                                                                                                                 |
 | [Canales y entrega](#entrega-de-documentos-de-la-atención)                                   | Portal/WhatsApp conservan solicitud, orden y dinero únicos. Entregar sin cuenta; asociación posterior conserva archivos. Adjuntar/descargar no entrega ni acredita lectura.                                                                                                                                                                                                     |
@@ -1465,7 +1477,7 @@ Cada historia y página debe cumplir todos sus criterios y tareas propios, inclu
 1. **Pruebas:** definir los casos unitarios, de integración y manuales aplicables, con entradas, pasos y resultados esperados; resolver los fallos que impidan aceptar la historia.
 2. **Seguridad:** comprobar validaciones y permisos en el servidor para proteger los registros y archivos de cada cliente y sede.
 3. **Uso en dispositivos:** comprobar celular, computadora y teclado, con etiquetas, foco visible y conservación del registro abierto y sus datos al guardar o cancelar.
-4. **Revisión técnica:** otro integrante del equipo profesional del escenario revisa el trabajo y se resuelven sus observaciones.
+4. **Revisión técnica:** otro Developer revisa cada cambio de código antes de integrarlo. Se registran el revisor y su visto bueno tras resolver las observaciones que impiden integrar.
 5. **Integración:** incorporar los cambios a la rama principal y comprobarlos en el entorno de pruebas previsto, conservando las funciones anteriores; los formularios compartidos utilizan los mismos registros y todos los componentes necesarios están disponibles antes de aceptar la página.
 6. **Documentación:** actualizar la documentación mínima de la función y su evidencia de comprobación, diferenciando resultados ejecutados y supuestos simulados.
 
@@ -1907,7 +1919,7 @@ T009, T026 y T078–T105 cubren correo, descargas, preparación, componentes reu
 | T087 | Calcular pagado/pendiente. | Consultoría, anticipo y saldo según [condiciones](#consultoría-y-aceptación-del-servicio); solo dinero confirmado descuenta. | T079 |
 | T088 | Construir selectores territoriales. | Catálogo y niveles dependientes compartidos entre solicitudes/ubicaciones. | T079, T092 |
 | T089 | Aplicar permisos a datos/archivos. | Comprobar correo y alcance en consultas/acciones/descargas según [permisos](#empresas-sedes-y-cuentas). | T006, T079 |
-| T090 | Recibir/revisar datos de factura. | Dentro de orden; César revisa sin alterar ficha maestra. | T086, T089 |
+| T090 | Recibir/revisar datos de factura. | César completa o revisa el receptor según [los campos de facturación](#datos-de-facturación-de-la-orden), sin alterar la ficha general. | T086, T088, T089 |
 | T091 | Actualizar seguimiento relacionado. | Componente común probado en S2: una confirmación actualiza los registros y vistas relacionados. Calendario, paneles y pagos lo reutilizan al integrar sus acciones. | T079, T086, T087 |
 | T092 | Construir menús adaptables. | Estructura según [Navegación](#navegación) y [Diseño](#diseño-y-comportamiento-en-dispositivos); ocultar destinos no entregados y reutilizar el componente al integrar cada página. Inicialmente César entra a Catálogos y el cliente a Mi cuenta. | T080 |
 | T093 | Construir tarjetas y tablas para cliente y César. | Tarjetas en celular y tablas en computadora desde S1, con los mismos datos y acciones por rol y sin ampliar sus permisos. | T079, T080, T092 |
@@ -2172,7 +2184,7 @@ para conocer mis saldos pendientes, acreditar transferencias y conservar el resp
 **Criterios de aceptación**
 
 1. Dado que el cliente consulta la sección de pagos de una orden autorizada, cuando carga la vista, entonces visualiza el monto pactado, el dinero efectivamente confirmado y el saldo pendiente en la única moneda de esa orden, CRC o USD.
-2. Dado que el cliente reporta un pago por SINPE Móvil o transferencia bancaria, cuando ingresa el monto, número de referencia y adjunta comprobante (PDF, JPG, PNG hasta 5 MiB), entonces el reporte queda almacenado como Pendiente de revisión.
+2. Dado que el cliente reporta un pago por SINPE Móvil o transferencia bancaria, cuando usa un medio permitido para la moneda de la orden e ingresa el monto, número de referencia y adjunta comprobante (PDF, JPG, PNG hasta 5 MiB), entonces el reporte queda almacenado como Pendiente de revisión.
 3. Dado que el cliente envía un reporte de pago, cuando se guarda el registro, entonces el saldo de la orden no se reduce hasta que César confirme que recibió el dinero: ingreso bancario para SINPE o transferencia y recepción física para efectivo.
 4. Dado que existen recibos o facturas electrónicas autorizadas para su atención, cuando el cliente selecciona descargar, entonces obtiene los archivos disponibles (PDF, XML de factura y respuesta de Hacienda, cuando exista) mediante descarga autenticada y segura.
 5. Dado que un reporte de pago fue rechazado por César, cuando el cliente consulta el detalle, entonces visualiza el motivo justificado y dispone de la opción para ingresar un nuevo reporte corregido.
@@ -2907,8 +2919,6 @@ Las **12 historias principales** organizan la documentación; H05, H07, H09 y H1
 
 Los principales riesgos son la dependencia de permisos por sede (H09.3), la verificación de dinero (H12.1 y H07.2), la custodia de XML/PDF (H12.3), las aprobaciones de César y la integración necesaria para publicar servicios. Algunas historias pequeñas dependen de tareas que se completan antes, dentro de otras historias o como componentes comunes; eso no implica duplicar esfuerzo. Las dependencias del backlog técnico de Semana 5 y las asignaciones de esta semana conservan la secuencia técnica de referencia.
 
-El ejercicio de clase **N08/N10: 16 puntos, 2 Sprints y ₡240.000** corresponde solo a dos funcionalidades y a supuestos de dos integrantes. **N08 no equivale a toda H09**, porque H09 incluye cuentas autorizadas e historiales; los importes y la velocidad del ejercicio parcial no sustituyen el plan completo de once puestos remunerados y César como PO sin honorarios.
-
 ### Capacidad y cierre en cinco sprints
 
 **Plazo fijo: 10 semanas y cinco sprints de dos semanas**, incluida la aceptación y el cierre. Los escenarios mantienen los inicios reservados y utilizan la duración O/Base/P de cada tarea. Los componentes previos se reutilizan; ninguna página se declara completa si todavía necesita tareas de otro sprint.
@@ -3427,7 +3437,7 @@ Los solicitantes y las decisiones corresponden a casos simulados con fecha de re
 
 ### Working Agreements
 
-Los acuerdos se aplican al escenario profesional según la [DoD y los criterios de aceptación](#criterios-de-terminación-y-aceptación), los [Sprint Backlogs](#sprints-y-sprint-backlogs) y los canales de Semana 7. Brian y Jeremy dan seguimiento documental como autores y desde sus [roles SM y D7](#roles-de-la-simulación).
+Los acuerdos se documentan en la Semana 10 del curso. En el escenario profesional se aplican desde S1 y se revisan al cierre de cada uno de los cinco sprints, según la [DoD y los criterios de aceptación](#criterios-de-terminación-y-aceptación), los [Sprint Backlogs](#sprints-y-sprint-backlogs) y los canales de Semana 7. Brian y Jeremy dan seguimiento documental como autores y desde sus [roles SM y D7](#roles-de-la-simulación).
 
 | ID | Tema | Acuerdo verificable |
 | --- | --- | --- |
@@ -3435,7 +3445,7 @@ Los acuerdos se aplican al escenario profesional según la [DoD y los criterios 
 | WA-02 | Daily y ausencias | Participar en el Daily de hasta 15 minutos cuando haya trabajo activo. Si un integrante no puede asistir, avisa al equipo y deja en el tablero su avance, siguiente paso y bloqueos en la misma jornada. SM consulta en privado ante ausencias repetidas. |
 | WA-03 | Impedimentos | Registrar el bloqueo en la tarjeta el mismo día, con causa, impacto y siguiente acción. Avisar a SM y escalar si sigue abierto tras un día hábil, según el Plan de Comunicaciones. Comunicar en la misma jornada cualquier amenaza a la DoD, el presupuesto o el cierre. |
 | WA-04 | Definition of Done | Antes de mover una historia a Hecho, comprobar criterios de aceptación, integración, pruebas, permisos y demás requisitos de la DoD. Adjuntar a la tarjeta la evidencia y el resultado de la revisión. |
-| WA-05 | Revisión técnica | Solicitar revisión de otro profesional antes de integrar cambios. Dejar constancia del revisor y resolver las observaciones que bloqueen la aceptación antes de integrar. |
+| WA-05 | Revisión técnica | Otro Developer revisa cada cambio de código antes de integrarlo. Registrar el revisor y su visto bueno tras resolver las observaciones que impiden integrar, según la DoD. |
 | WA-06 | Responsabilidades Scrum | Registrar quién resolvió cada decisión. PO responde por valor y prioridad, los Developers deciden la solución técnica y responden por la calidad, y SM facilita el proceso y da seguimiento a impedimentos. |
 | WA-07 | Resolución colaborativa | Exponer el desacuerdo con hechos observables, criterios verificables y su efecto en el Sprint Goal. Escuchar las alternativas y registrar la opción acordada. SM facilita el diálogo en un día hábil del escenario cuando haga falta. |
 | WA-08 | Escalamiento | Si el diálogo no resuelve el desacuerdo, SM canaliza los temas técnicos a Developers con apoyo de D7 y los de alcance o prioridad a PO. Registrar alternativas y responsable. Si falta una decisión de César (PO), conservar la decisión pendiente y avanzar solo en trabajo independiente autorizado. |
@@ -3467,4 +3477,4 @@ WA-01, WA-04, WA-06 y WA-09 obtienen 5 de ambos en el caso porque fijan cómo ra
 
 En las Retrospectives previstas, SM facilitaría la revisión de tarjetas con impedimentos y ausencias, decisiones con referencias, comprobaciones de la DoD y revisiones técnicas, y solicitudes CR con su resolución. El equipo contrastaría esas evidencias con los acuerdos y seleccionaría de una a tres mejoras para el Sprint Backlog siguiente. Jeremy seguiría los compromisos y Brian documentaría cada acuerdo revisado, la acción, su responsable, fecha y comprobación.
 
-La [Retrospective de S1 de Semana 9](#acta-de-sprint-retrospective-del-sprint-1) sirve como referencia para ese seguimiento con AM01–AM03. Sus resultados pertenecen al cierre simulado de S1. La revisión de los acuerdos de Semana 10 queda prevista para las Retrospectives futuras del escenario.
+La [Retrospective de S1 de Semana 9](#acta-de-sprint-retrospective-del-sprint-1) sirve como referencia para ese seguimiento con AM01–AM03. Sus resultados pertenecen al cierre simulado de S1.
