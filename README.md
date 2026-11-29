@@ -334,7 +334,7 @@ Capacidades previstas del producto:
 
 ## Bitácora de cambios del proyecto
 
-> **Fuente:** El historial de Git de `main` anterior a R26 comprende hasta `c47bb7f`. R26 reúne los siete commits siguientes, hasta `793fdc4`. Los cambios editoriales posteriores a ese corte pueden consultarse en el historial de Git. Los archivos agregados (A), modificados (M) o eliminados (D) se comparan con el primer padre de cada commit; las diferencias respecto de otra rama se explican aparte.
+> **Fuente:** El historial de Git de `main` anterior a R26 comprende hasta `c47bb7f`. R26 reúne los siete commits siguientes, hasta `793fdc4`. R27 documenta la asignación de roles y su presupuesto el 28/11/2026; los cambios editoriales posteriores al corte de R26 pueden consultarse en el historial de Git. Los archivos agregados (A), modificados (M) o eliminados (D) se comparan con el primer padre de cada commit; las diferencias respecto de otra rama se explican aparte.
 
 ### Archivos incorporados y eliminados
 
@@ -347,7 +347,7 @@ Capacidades previstas del producto:
 
 ### Historial de commits y entregas
 
-La numeración R01–R25 clasifica retrospectivamente las revisiones documentales en el orden de este historial. Es independiente de las etiquetas y publicaciones de Git. La fusión `8e555d3` conserva la revisión del primer padre. R26 agrupa los commits de esta revisión documental. La columna Semana identifica el tema académico de cada cambio a partir del contenido, incluso cuando la sección recibió su numeración definitiva más tarde.
+La numeración R01–R25 clasifica retrospectivamente las revisiones documentales en el orden de este historial. Es independiente de las etiquetas y publicaciones de Git. La fusión `8e555d3` conserva la revisión del primer padre. R26 agrupa los commits de su revisión documental; R27 identifica la actualización de roles y costos. La columna Semana identifica el tema académico de cada cambio a partir del contenido, incluso cuando la sección recibió su numeración definitiva más tarde.
 
 | Fecha | Versión documental | Semana académica | Commit o entrega | Autor | Cambio | Archivos | Secciones agregadas, reemplazadas o retiradas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,6 +384,7 @@ La numeración R01–R25 clasifica retrospectivamente las revisiones documentale
 | 18/11/2026 | R26 | 10 | `a1f8e50` | Brian Rodriguez | docs: incorporar las solicitudes de cambio de Semana 10 | M `README.md` | Incorpora el flujo de cambios y CR-01 y CR-02. |
 | 18/11/2026 | R26 | 10 | `284edd2` | Brian Rodriguez | docs: incorporar los Working Agreements y el puño de cinco | M `README.md` | Incorpora WA-01 a WA-10, la evaluación simulada y su seguimiento. |
 | 18/11/2026 | R26 | Transversal (bitácora) | `793fdc4` | Brian Rodriguez | `docs: cerrar la revisión documental R26 en la bitácora` | M `README.md` | Sustituye las entradas provisionales con los commits de la revisión R26. |
+| 28/11/2026 | R27 | 2, 3, 5–10 (transversal) | `docs: alinear roles y presupuesto del equipo RYC` | Brian y Jeremy — autores del expediente | Un puesto por persona: César, PO sin honorarios; Jeremy, Developer D7; Brian, único Scrum Master SM | M `README.md`; sin archivos nuevos o eliminados | QA1 ejecuta T094/T096/T099; D7 prepara T103/T104. Se alinean roles, reuniones, comunicaciones, riesgos y capacidad. Se corrige el resumen de S2 a 444,8 h técnicas planificables. Las 160 h de SM se reservan solo para facilitación. Frente al plan publicado, las horas remuneradas pasan de 2.220 a 2.184 y el presupuesto de ₡24.542.150 a ₡24.036.150 antes de impuestos; se conservan alcance, puntos, esfuerzo y cinco sprints. |
 
 ### Correcciones de la entrega del 05/11/2026
 
@@ -405,15 +406,15 @@ Resumen de la revisión del 05/11/2026 con base en las observaciones de la profe
 
 César concentra la operación y el conocimiento de RYC; su disponibilidad condiciona consultas y validación. La información histórica está dispersa: él decide qué incorporar.
 
-Brian y Jeremy preparan el expediente; el equipo profesional hipotético representa la ejecución en diez semanas y cinco sprints. La aplicación necesita Internet, dispositivos compatibles y alojamiento. Priorizar ordena la construcción manteniendo el alcance.
+Brian y Jeremy son autores del expediente y representan un único puesto remunerado cada uno: Jeremy, D7 — Developer; Brian, SM — único Scrum Master. César es PO — Product Owner, responsable del objetivo, las prioridades y las decisiones del producto, como aporte de RYC sin honorarios. D1–D6, QA1, QA2 y UX completan el equipo para diez semanas y cinco sprints. La aplicación necesita Internet, dispositivos compatibles y alojamiento; priorizar ordena la construcción manteniendo el alcance.
 
 ### Registro de interesados
 
 | Interesado                                                            | Necesidad                                                  | Poder | Interés | Actitud inicial     | Estrategia                                              | Responsable documental |
 | --------------------------------------------------------------------- | ---------------------------------------------------------- | ----- | ------- | ------------------- | ------------------------------------------------------- | ---------------------- |
-| César Rodríguez Corrales, propietario y operador                      | Centralizar clientes, visitas, tratamientos y seguimiento. | 5     | 5       | Favorable           | Consultar necesidades y validar avances de cerca.       | Brian y Jeremy         |
-| Brian Rodríguez Pérez y Jeremy Rodríguez Esquivel, autores académicos | Requisitos y retroalimentación para el plan.               | 4     | 5       | Favorable           | Coordinar expediente, dudas y decisiones.               | Brian y Jeremy         |
-| Once profesionales hipotéticos                                        | Requisitos, dependencias y disponibilidad suficientes.     | 4     | 5       | Favorable, supuesto | Representar asignaciones, capacidad, costos y revisión. | Brian y Jeremy         |
+| César Rodríguez Corrales, propietario y Product Owner | Centralizar la operación y decidir el objetivo, las prioridades y la aceptación del producto. | 5 | 5 | Favorable | Gestionar de cerca las decisiones de negocio y producto. | Brian y Jeremy |
+| Brian Rodríguez Pérez y Jeremy Rodríguez Esquivel, autores y participantes del equipo simulado | Requisitos claros para el expediente y sus puestos SM y D7, respectivamente. | 4 | 5 | Favorable | Coordinar documentación, solución técnica, calidad e impedimentos. | Brian y Jeremy |
+| Otros nueve profesionales hipotéticos: D1–D6, QA1, QA2 y UX | Requisitos, dependencias y disponibilidad suficientes. | 4 | 5 | Favorable, supuesto | Representar asignaciones, capacidad, costos y revisión sin duplicar a Brian, Jeremy ni César. | Brian y Jeremy |
 | Clientes particulares                                                 | Historial, próximas visitas y solicitudes.                 | 2     | 4       | Favorable           | Informar y recoger comentarios del portal.              | Jeremy                 |
 | Empresas clientes                                                     | Seguimiento de servicios y tratamientos.                   | 3     | 5       | Favorable           | Informar, consultar y validar necesidades del portal.   | Brian                  |
 | Encargados de empresas                                                | Coordinar visitas e información para recibirlas.           | 3     | 5       | Favorable           | Informar y consultar la coordinación.                   | Jeremy                 |
@@ -423,7 +424,7 @@ Brian y Jeremy preparan el expediente; el equipo profesional hipotético represe
 
 ### Justificación de valoraciones relevantes
 
-- **Autores y profesionales: poder 4, interés 5.** Planifican y ejecutarían, respectivamente; César valida el negocio.
+- **Brian, Jeremy y los otros profesionales: poder 4, interés 5.** Elaboran el expediente y representan la ejecución según sus roles; César, como PO, decide las prioridades y valida el negocio.
 - **Empresas y encargados: poder 3, interés 5.** Aportan requisitos y coordinación, sin autoridad identificada para aprobar cambios ni representar siempre a la empresa.
 - **Proveedores: poder 2, interés 2.** Información puntual, sin autoridad sobre el sistema.
 - **Reguladores: poder 5, interés 2.** Pueden condicionar decisiones sin participar diariamente. Falta identificar entidades y disposiciones concretas.
@@ -889,7 +890,7 @@ César aprueba número internacional público, cobros, instrucciones de efectivo
 
 **T078 — Preparación** organiza versiones, instrucciones, datos aprobados y entorno local (MySQL, correo de prueba, archivos privados); **T079 — Modelo de datos** carga esos datos.
 
-**T101 — Publicación en Railway**, a cargo del profesional DevOps: Laravel, MySQL, variables, HTTPS y volúmenes persistentes para datos y archivos privados. El escenario con SMTP requiere **Railway Pro o superior**, según su [política de correo saliente](https://docs.railway.com/networking/outbound-networking). Comprobar envío, descargas autorizadas y permanencia tras reinicios/actualizaciones. Brian y Jeremy documentan dependencias/aceptación.
+**T101 — Publicación en Railway**, a cargo de D4, desarrollador responsable del despliegue: Laravel, MySQL, variables, HTTPS y volúmenes persistentes para datos y archivos privados. El escenario con SMTP requiere **Railway Pro o superior**, según su [política de correo saliente](https://docs.railway.com/networking/outbound-networking). Comprobar envío, descargas autorizadas y permanencia tras reinicios/actualizaciones. Brian y Jeremy documentan dependencias/aceptación.
 
 Los [costos de infraestructura](#infraestructura-y-operación-prevista) son provisiones, sin contratación ni precio garantizado.
 
@@ -1478,7 +1479,7 @@ En el curso se documentan los casos y la evidencia esperada de esa ejecución; l
 
 El escenario termina en **10 semanas y 5 sprints de 2 semanas**, incluido el cierre. **Cada una de las 12 historias principales se construye y acepta completa en un solo sprint**, con todas sus tareas propias, subdivisiones y componentes necesarios. H04 reúne dos páginas que se entregan juntas; las demás historias conservan su página. Son **13 páginas, 16 subdivisiones y 105 tareas únicas**.
 
-Cada sprint incluye una **Sprint Review planificada** en su fecha de referencia, facilitada por QSM como Scrum Master del escenario. La [Semana 9](#semana-9--funciones-responsabilidades-y-equipo-del-proyecto) desarrolla las actas de Review y Retrospective de S1 como caso documental, con resultados y comentarios supuestos identificados. Las demás revisiones permanecen planificadas; ninguna se presenta como una reunión real realizada.
+Cada sprint incluye una **Sprint Review planificada** en su fecha de referencia, facilitada por SM como Scrum Master del escenario. La [Semana 9](#semana-9--funciones-responsabilidades-y-equipo-del-proyecto) desarrolla las actas de Review y Retrospective de S1 como caso documental, con resultados y comentarios supuestos identificados. Las demás revisiones permanecen planificadas; ninguna se presenta como una reunión real realizada.
 
 Las ocho historias sin subdividir y las dieciséis subdivisiones conservan las 24 unidades de estimación y los **124 puntos**, contados una vez. Las cuatro subdivisiones de cada principal se entregan juntas; no se acepta una página a medias para completar sus otras partes después.
 
@@ -1510,7 +1511,7 @@ Cada página se integra, prueba y documenta en su sprint según la DoD. La reuti
 
 **Aceptación:** verificar la página completa, sus componentes, pruebas, permisos, precedencia y carga profesional. Ninguna tarea propia o componente necesario queda pendiente para aceptar esa página.
 
-**Sprint Review planificada — 23/09/2026 (simulada):** dura hasta 2 h y la facilita QSM como Scrum Master. Participan PO, el equipo del sprint y César, con unos 30 min para César según su disponibilidad. Brian coordina el seguimiento documental y Jeremy registra acuerdos como [participantes académicos](#roles-de-la-simulación). La participación de César se coordina conforme al [Plan de Comunicaciones](#interesados-y-comunicaciones-académicas). Se revisarían Landing, inicio de sesión, registro, recuperación, Mi cuenta y Catálogos (H01–H04, H08 y H11; 28 puntos) frente al Sprint Goal, los criterios de aceptación y la DoD. La [acta de Semana 9](#acta-de-sprint-review-del-sprint-1) representa ese cierre y sus observaciones como supuestos académicos; no acredita una reunión ni pruebas reales.
+**Sprint Review planificada — 23/09/2026 (simulada):** dura hasta 2 h y la facilita SM como Scrum Master. Participan César (PO), Jeremy (D7), Brian (SM) y los demás profesionales activos del sprint. César interviene como miembro del Scrum Team durante la revisión prevista; Jeremy explica la solución técnica y Brian facilita el evento y registra acuerdos. Los [roles](#roles-de-la-simulación) y su disponibilidad pertenecen al escenario, sin acreditar reuniones reales. La participación de César se coordina conforme al [Plan de Comunicaciones](#interesados-y-comunicaciones-académicas). Se revisarían Landing, inicio de sesión, registro, recuperación, Mi cuenta y Catálogos (H01–H04, H08 y H11; 28 puntos) frente al Sprint Goal, los criterios de aceptación y la DoD. La [acta de Semana 9](#acta-de-sprint-review-del-sprint-1) representa ese cierre y sus observaciones como supuestos académicos; no acredita una reunión ni pruebas reales.
 
 #### Sprint 2: clientes, cobros y documentos completos
 
@@ -1534,7 +1535,7 @@ Cada página se integra, prueba y documenta en su sprint según la DoD. La reuti
 
 **Aceptación:** verificar la página completa, sus componentes, pruebas, permisos, precedencia y carga profesional. Ninguna tarea propia o componente necesario queda pendiente para aceptar esa página.
 
-**Sprint Review planificada — 07/10/2026 (simulada):** dura hasta 2 h y la facilita QSM como Scrum Master. Participan PO, el equipo del sprint y César, con unos 30 min para César según su disponibilidad. Brian coordina el seguimiento documental y Jeremy registra acuerdos como [participantes académicos](#roles-de-la-simulación). Se revisarían Clientes y Cobros y documentos (H09 y H12 con sus ocho subdivisiones; 42 puntos), en especial los permisos por sede y que solo el dinero confirmado reduzca saldos. Todavía no se ha realizado y no tiene resultados registrados.
+**Sprint Review planificada — 07/10/2026 (simulada):** dura hasta 2 h y la facilita SM como Scrum Master. Participan César (PO), Jeremy (D7), Brian (SM) y los demás profesionales activos del sprint. César interviene como miembro del Scrum Team durante la revisión prevista; Jeremy explica la solución técnica y Brian facilita el evento y registra acuerdos. Los [roles](#roles-de-la-simulación) y su disponibilidad pertenecen al escenario, sin acreditar reuniones reales. Se revisarían Clientes y Cobros y documentos (H09 y H12 con sus ocho subdivisiones; 42 puntos), en especial los permisos por sede y que solo el dinero confirmado reduzca saldos. Todavía no se ha realizado y no tiene resultados registrados.
 
 #### Sprint 3: agenda y atención administrativa completas
 
@@ -1556,7 +1557,7 @@ Cada página se integra, prueba y documenta en su sprint según la DoD. La reuti
 
 **Aceptación:** verificar la página completa, sus componentes, pruebas, permisos, precedencia y carga profesional. Ninguna tarea propia o componente necesario queda pendiente para aceptar esa página.
 
-**Sprint Review planificada — 21/10/2026 (simulada):** dura hasta 2 h y la facilita QSM como Scrum Master. Participan PO, el equipo del sprint y César, con unos 30 min para César según su disponibilidad. Brian coordina el seguimiento documental y Jeremy registra acuerdos como [participantes académicos](#roles-de-la-simulación). Se revisarían Calendario y el Panel de administración (H07 con sus cuatro subdivisiones y H10; 28 puntos), desde el contacto hasta el servicio publicado, incluido el bloqueo del inicio sin pago previo confirmado. Todavía no se ha realizado y no tiene resultados registrados.
+**Sprint Review planificada — 21/10/2026 (simulada):** dura hasta 2 h y la facilita SM como Scrum Master. Participan César (PO), Jeremy (D7), Brian (SM) y los demás profesionales activos del sprint. César interviene como miembro del Scrum Team durante la revisión prevista; Jeremy explica la solución técnica y Brian facilita el evento y registra acuerdos. Los [roles](#roles-de-la-simulación) y su disponibilidad pertenecen al escenario, sin acreditar reuniones reales. Se revisarían Calendario y el Panel de administración (H07 con sus cuatro subdivisiones y H10; 28 puntos), desde el contacto hasta el servicio publicado, incluido el bloqueo del inicio sin pago previo confirmado. Todavía no se ha realizado y no tiene resultados registrados.
 
 #### Sprint 4: Panel del cliente completo y respaldos
 
@@ -1577,7 +1578,7 @@ Cada página se integra, prueba y documenta en su sprint según la DoD. La reuti
 
 **Aceptación:** verificar la página completa, sus componentes, pruebas, permisos, precedencia y carga profesional. Ninguna tarea propia o componente necesario queda pendiente para aceptar esa página.
 
-**Sprint Review planificada — 04/11/2026 (simulada):** dura hasta 2 h y la facilita QSM como Scrum Master. Participan PO, el equipo del sprint y César, con unos 30 min para César según su disponibilidad. Brian coordina el seguimiento documental y Jeremy registra acuerdos como [participantes académicos](#roles-de-la-simulación). Se revisarían el Panel del cliente (H05 con sus cuatro subdivisiones; 18 puntos), las comprobaciones de T094 y T098 y la evidencia de respaldos de T102. Todavía no se ha realizado y no tiene resultados registrados.
+**Sprint Review planificada — 04/11/2026 (simulada):** dura hasta 2 h y la facilita SM como Scrum Master. Participan César (PO), Jeremy (D7), Brian (SM) y los demás profesionales activos del sprint. César interviene como miembro del Scrum Team durante la revisión prevista; Jeremy explica la solución técnica y Brian facilita el evento y registra acuerdos. Los [roles](#roles-de-la-simulación) y su disponibilidad pertenecen al escenario, sin acreditar reuniones reales. Se revisarían el Panel del cliente (H05 con sus cuatro subdivisiones; 18 puntos), las comprobaciones de T094 y T098 y la evidencia de respaldos de T102. Todavía no se ha realizado y no tiene resultados registrados.
 
 #### Sprint 5: Pagos y documentos, validación integral y cierre
 
@@ -1598,7 +1599,7 @@ Cada página se integra, prueba y documenta en su sprint según la DoD. La reuti
 
 **Aceptación:** verificar la página completa de H06 y su integración con el panel, contrastar los resultados de la regresión integral y la guía definitiva con todas las páginas terminadas, y corregir y volver a verificar cualquier fallo antes del cierre simulado.
 
-**Sprint Review planificada — 18/11/2026 (simulada):** dura hasta 2 h y la facilita QSM como Scrum Master. Participan PO, el equipo del sprint y César, con unos 30 min para César según su disponibilidad. Brian coordina el seguimiento documental y Jeremy registra acuerdos como [participantes académicos](#roles-de-la-simulación). Se revisarían Pagos y documentos (H06; 8 puntos), los resultados de la regresión integral (T095–T097 y T099), la guía de T103 y la aceptación conjunta de T104 antes del cierre de T105. Todavía no se ha realizado y no tiene resultados registrados.
+**Sprint Review planificada — 18/11/2026 (simulada):** dura hasta 2 h y la facilita SM como Scrum Master. Participan César (PO), Jeremy (D7), Brian (SM) y los demás profesionales activos del sprint. César interviene como miembro del Scrum Team durante la revisión prevista; Jeremy explica la solución técnica y Brian facilita el evento y registra acuerdos. Los [roles](#roles-de-la-simulación) y su disponibilidad pertenecen al escenario, sin acreditar reuniones reales. Se revisarían Pagos y documentos (H06; 8 puntos), los resultados de la regresión integral (T095–T097 y T099), la guía de T103 y la aceptación conjunta de T104 antes del cierre de T105. Todavía no se ha realizado y no tiene resultados registrados.
 
 ### Backlog técnico de implementación
 
@@ -1622,7 +1623,7 @@ Las 12 historias principales organizan las funciones por objetivo y página. H05
 
 Los ID ordenan el catálogo; prioridad/dependencias ordenan ejecución. T078–T081 preparan la aplicación en Sprint 1 aunque tengan número mayor. Total: **12 historias principales, 16 subdivisiones en 4 de ellas, 13 páginas y 105 tareas**.
 
-**Responsable documental:** Brian, Jeremy o Brian y Jeremy. **Cliente/César:** usuarios. **Ejecutor:** profesional hipotético, identificado en [puestos](#puestos-experiencia-y-dedicación).
+**Responsable documental:** Brian, Jeremy o Brian y Jeremy, como autores reales del expediente. **Cliente/César:** usuarios de la aplicación. **Ejecutor del escenario:** persona identificada en [puestos](#puestos-experiencia-y-dedicación); D7 es Jeremy y SM es Brian. Ser autor de una historia no implica ejecutar todas sus tareas técnicas.
 
 #### Dependencias de construcción y reglas de uso
 
@@ -1941,7 +1942,7 @@ T009, T026 y T078–T105 cubren correo, descargas, preparación, componentes reu
 | ID   | Tarea                      | Resultado comprobable                                                                                                           | Dependencias          |
 | ---- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
 | T103 | Preparar guía para César. | Guía definitiva en S5 después de completar H06 y con todas las páginas y respaldos disponibles; revisar su concordancia durante la aceptación conjunta. | T010, T022, T023, T025, T027, T042, T061, T077, T101, T102 |
-| T104 | Validar entrega con César. | Aceptación simulada de las 12 historias principales, incluidas las 16 subdivisiones de H05, H07, H09 y H12, y las tareas comunes tras T001–T103, según [criterios](#criterios-de-terminación-y-aceptación). | T001–T103 |
+| T104 | Preparar la aceptación con César. | Jeremy (D7) reúne el alcance y la evidencia técnica de QA1/QA2 y prepara la revisión de las 12 historias principales, sus 16 subdivisiones y las tareas comunes tras T001–T103. César (PO) representa la decisión de aceptación según [criterios](#criterios-de-terminación-y-aceptación); Brian (SM) facilita el evento sin ejecutar pruebas. La preparación no equivale a una aprobación real. | T001–T103 |
 | T105 | Documentar cierre. | Aceptación, resultados y lecciones conservados. | T104 |
 
 #### Reutilización y comprobación de los componentes comunes
@@ -2629,16 +2630,16 @@ Las ocho historias sin subdividir suman **44 puntos** y las dieciséis subdivisi
 
 ### Estimación y asignación de las tareas
 
-**Horas-persona:** O = favorable, Base = esfuerzo previsto y P = desfavorable. Las cifras conservan implementación, validaciones, pruebas, revisión y documentación. Coordinación y ceremonias usan la reserva de disponibilidad; los autores académicos no son los profesionales contratados del escenario.
+**Horas-persona:** O = favorable, Base = esfuerzo previsto y P = desfavorable. Incluyen implementación, validaciones, pruebas, revisión y documentación. Los puestos técnicos reservan un 20% de su bolsa bruta para coordinación e interrupciones; la facilitación de Brian (SM) tiene su propia bolsa y no se cuenta como capacidad técnica. Brian y Jeremy conservan su responsabilidad como autores; no se presume una contratación real.
 
 - **O:** Base × 0,65, redondeada hacia abajo a pares, mínimo 2 h.
 - **P:** Base × 1,5; × 1,8 en las tareas de mayor riesgo, redondeada hacia arriba a pares. T101, T102, T094, T098 y T103 conservan la suma de sus actividades, dentro de un solo sprint cada una.
 - **Bloque reservado:** posición dentro de 64 h efectivas por sprint, dimensionada con P. Se conserva el inicio y se usa la duración O/Base/P correspondiente; un esfuerzo menor libera parte del bloque. No son horas del reloj.
-- **Asignación:** los códigos identifican personas. D4 combina desarrollo y DevOps con una sola bolsa y sin tareas simultáneas. Cada tarea indica un único profesional, sprint y bloque; los componentes se contabilizan una vez.
+- **Asignación:** cada código identifica a una persona con un puesto. Jeremy es Developer (D7), Brian es Scrum Master (SM), QA1 y QA2 realizan las pruebas independientes, y D4 es un desarrollador con experiencia en despliegue. Cada tarea técnica tiene un único ejecutor, sprint y bloque; los componentes se contabilizan una vez. SM no ejecuta tareas técnicas T.
 
 | ID | Historia o común | Sprint | Profesional | O (h) | Base (h) | P (h) | Bloque reservado |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T001 | H01 | S1 | LT | 6 | 12 | 18 | S1: 18–36 |
+| T001 | H01 | S1 | D7 | 6 | 12 | 18 | S1: 18–36 |
 | T002 | H01 | S1 | D5 | 4 | 8 | 12 | S1: 52–64 |
 | T003 | H02 | S1 | D3 | 2 | 6 | 10 | S1: 30–40 |
 | T004 | H02 | S1 | D3 | 4 | 8 | 12 | S1: 52–64 |
@@ -2650,13 +2651,13 @@ Las ocho historias sin subdividir suman **44 puntos** y las dieciséis subdivisi
 | T010 | H05.4 | S4 | D6 | 2 | 6 | 10 | S4: 38–48 |
 | T011 | H05.1 | S4 | D1 | 6 | 10 | 16 | S4: 0–16 |
 | T012 | H05.1 | S4 | D2 | 4 | 8 | 12 | S4: 16–28 |
-| T013 | H05.3 | S4 | LT | 2 | 6 | 10 | S4: 28–38 |
+| T013 | H05.3 | S4 | D7 | 2 | 6 | 10 | S4: 28–38 |
 | T014 | H05.1 | S4 | D6 | 2 | 4 | 6 | S4: 28–34 |
 | T015 | H05.3 | S4 | D2 | 4 | 8 | 12 | S4: 28–40 |
 | T016 | H05.3 | S4 | D5 | 2 | 4 | 6 | S4: 28–34 |
 | T017 | H05.2 | S4 | D5 | 4 | 8 | 12 | S4: 0–12 |
-| T018 | H05.2 | S4 | LT | 2 | 6 | 10 | S4: 0–10 |
-| T019 | H05.2 | S4 | LT | 2 | 6 | 10 | S4: 10–20 |
+| T018 | H05.2 | S4 | D7 | 2 | 6 | 10 | S4: 0–10 |
+| T019 | H05.2 | S4 | D7 | 2 | 6 | 10 | S4: 10–20 |
 | T020 | H05.4 | S4 | D2 | 4 | 8 | 12 | S4: 0–12 |
 | T021 | H05.4 | S4 | D6 | 2 | 6 | 10 | S4: 12–22 |
 | T022 | H06 | S5 | D3 | 6 | 10 | 16 | S5: 0–16 |
@@ -2665,7 +2666,7 @@ Las ocho historias sin subdividir suman **44 puntos** y las dieciséis subdivisi
 | T025 | H06 | S5 | D1 | 4 | 8 | 12 | S5: 16–28 |
 | T026 | Común | S2 | D6 | 6 | 12 | 18 | S2: 36–54 |
 | T027 | H07.4 | S3 | D2 | 4 | 8 | 12 | S3: 52–64 |
-| T028 | H07.1 | S3 | LT | 6 | 10 | 16 | S3: 0–16 |
+| T028 | H07.1 | S3 | D7 | 6 | 10 | 16 | S3: 0–16 |
 | T029 | H07.1 | S3 | D3 | 4 | 8 | 12 | S3: 16–28 |
 | T030 | H07.2 | S3 | D3 | 6 | 12 | 22 | S3: 42–64 |
 | T031 | H07.1 | S3 | D2 | 6 | 10 | 16 | S3: 16–32 |
@@ -2675,23 +2676,23 @@ Las ocho historias sin subdividir suman **44 puntos** y las dieciséis subdivisi
 | T035 | H07.3 | S3 | D4 | 6 | 12 | 18 | S3: 0–18 |
 | T036 | H07.3 | S3 | D6 | 2 | 6 | 10 | S3: 0–10 |
 | T037 | H07.3 | S3 | D4 | 2 | 4 | 6 | S3: 18–24 |
-| T038 | H07.4 | S3 | LT | 6 | 10 | 18 | S3: 34–52 |
-| T039 | H07.4 | S3 | LT | 2 | 6 | 10 | S3: 54–64 |
+| T038 | H07.4 | S3 | D7 | 6 | 10 | 18 | S3: 34–52 |
+| T039 | H07.4 | S3 | D7 | 2 | 6 | 10 | S3: 54–64 |
 | T040 | H07.2 | S3 | D4 | 6 | 12 | 18 | S3: 46–64 |
-| T041 | H08 | S1 | LT | 2 | 6 | 10 | S1: 42–52 |
+| T041 | H08 | S1 | D7 | 2 | 6 | 10 | S1: 42–52 |
 | T042 | H08 | S1 | D1 | 2 | 4 | 6 | S1: 58–64 |
 | T043 | H09.1 | S2 | D2 | 4 | 8 | 12 | S2: 0–12 |
 | T044 | H09.1 | S2 | D1 | 4 | 8 | 12 | S2: 0–12 |
 | T045 | H09.1 | S2 | D5 | 6 | 12 | 18 | S2: 12–30 |
 | T046 | H09.1 | S2 | D4 | 4 | 8 | 12 | S2: 44–56 |
 | T047 | H09.2 | S2 | D2 | 4 | 8 | 12 | S2: 12–24 |
-| T048 | H09.2 | S2 | LT | 4 | 8 | 12 | S2: 30–42 |
+| T048 | H09.2 | S2 | D7 | 4 | 8 | 12 | S2: 30–42 |
 | T049 | H09.2 | S2 | D3 | 2 | 4 | 6 | S2: 56–62 |
 | T050 | H09.3 | S2 | D1 | 2 | 6 | 10 | S2: 12–22 |
 | T051 | H09.3 | S2 | D2 | 6 | 12 | 22 | S2: 30–52 |
 | T052 | H09.3 | S2 | D4 | 2 | 4 | 6 | S2: 58–64 |
 | T053 | H09.4 | S2 | D5 | 4 | 8 | 12 | S2: 30–42 |
-| T054 | H09.4 | S2 | LT | 2 | 6 | 10 | S2: 54–64 |
+| T054 | H09.4 | S2 | D7 | 2 | 6 | 10 | S2: 54–64 |
 | T055 | H09.4 | S2 | D5 | 2 | 6 | 10 | S2: 42–52 |
 | T056 | H10 | S3 | D6 | 2 | 6 | 10 | S3: 54–64 |
 | T057 | H10 | S3 | D6 | 2 | 6 | 10 | S3: 42–52 |
@@ -2714,34 +2715,34 @@ Las ocho historias sin subdividir suman **44 puntos** y las dieciséis subdivisi
 | T074 | H12.2 | S2 | D6 | 2 | 6 | 10 | S2: 54–64 |
 | T075 | H12.3 | S2 | D6 | 12 | 20 | 36 | S2: 0–36 |
 | T076 | H12.3 | S2 | D3 | 4 | 8 | 12 | S2: 44–56 |
-| T077 | H12.4 | S2 | LT | 4 | 8 | 12 | S2: 42–54 |
+| T077 | H12.4 | S2 | D7 | 4 | 8 | 12 | S2: 42–54 |
 | T078 | Común | S1 | D4 | 4 | 8 | 12 | S1: 0–12 |
 | T079 | Común | S1 | D6 | 10 | 16 | 30 | S1: 12–42 |
 | T080 | Común | S1 | UX | 6 | 12 | 18 | S1: 0–18 |
 | T081 | Común | S1 | D5 | 2 | 4 | 8 | S1: 42–50 |
 | T082 | Común | S1 | D2 | 4 | 8 | 12 | S1: 18–30 |
-| T083 | Común | S1 | LT | 2 | 4 | 6 | S1: 36–42 |
+| T083 | Común | S1 | D7 | 2 | 4 | 6 | S1: 36–42 |
 | T084 | Común | S3 | D1 | 6 | 10 | 16 | S3: 0–16 |
 | T085 | Común | S3 | D4 | 2 | 6 | 10 | S3: 32–42 |
 | T086 | Común | S2 | D3 | 8 | 14 | 26 | S2: 0–26 |
 | T087 | Común | S2 | D4 | 6 | 12 | 22 | S2: 0–22 |
 | T088 | Común | S1 | D4 | 6 | 10 | 16 | S1: 48–64 |
-| T089 | Común | S2 | LT | 10 | 16 | 30 | S2: 0–30 |
+| T089 | Común | S2 | D7 | 10 | 16 | 30 | S2: 0–30 |
 | T090 | Común | S2 | D2 | 4 | 8 | 12 | S2: 52–64 |
 | T091 | Común | S2 | D3 | 6 | 10 | 18 | S2: 26–44 |
 | T092 | Común | S1 | D5 | 10 | 16 | 24 | S1: 18–42 |
 | T093 | Común | S1 | D1 | 6 | 10 | 16 | S1: 42–58 |
-| T094 | Común | S4 | QSM | 8 | 14 | 22 | S4: 28–50 |
+| T094 | Común | S4 | QA1 | 8 | 14 | 22 | S4: 28–50 |
 | T095 | Común | S5 | QA2 | 10 | 16 | 24 | S5: 0–24 |
-| T096 | Común | S5 | QSM | 10 | 16 | 24 | S5: 18–42 |
+| T096 | Común | S5 | QA1 | 10 | 16 | 24 | S5: 18–42 |
 | T097 | Común | S5 | QA2 | 6 | 12 | 18 | S5: 28–46 |
 | T098 | Común | S4 | QA2 | 6 | 12 | 18 | S4: 34–52 |
-| T099 | Común | S5 | QSM | 6 | 12 | 18 | S5: 0–18 |
-| T100 | Común | S1 | LT | 4 | 8 | 12 | S1: 52–64 |
+| T099 | Común | S5 | QA1 | 6 | 12 | 18 | S5: 0–18 |
+| T100 | Común | S1 | D7 | 4 | 8 | 12 | S1: 52–64 |
 | T101 | Común | S1 | D4 | 10 | 22 | 34 | S1: 12–46 |
 | T102 | Común | S4 | D4 | 12 | 24 | 38 | S4: 0–38 |
-| T103 | Común | S5 | PO | 6 | 10 | 16 | S5: 28–44 |
-| T104 | Común | S5 | PO | 4 | 8 | 12 | S5: 46–58 |
+| T103 | Común | S5 | D7 | 6 | 10 | 16 | S5: 28–44 |
+| T104 | Común | S5 | D7 | 4 | 8 | 12 | S5: 46–58 |
 | T105 | Común | S5 | QA2 | 2 | 4 | 6 | S5: 58–64 |
 
 **Totales O/Base/P: 466 / 926 / 1.482 h.** Cada una de las 105 tareas se estima y asigna una sola vez. T009 y T026 conservan sus horas al pasar a componentes comunes.
@@ -2754,27 +2755,29 @@ T102 — Respaldos: diario 4/8/12, externo cifrado 2/6/10 y restauración 6/10/1
 
 #### Puestos, experiencia y dedicación
 
-**Once profesionales hipotéticos con dedicaciones parciales:** siete desarrolladores, incluidos LT, D4 con DevOps y D6 como refuerzo senior; dos profesionales de calidad/facilitación; UX y Product Owner. **2.220 h brutas ≈ 5,55 personas a tiempo completo durante diez semanas**. Brian y Jeremy elaboran el expediente; César aporta decisiones del negocio.
+**Once puestos remunerados en el escenario:** Jeremy (D7), Brian (SM), D1–D6, QA1, QA2 y UX. Con César (PO, aporte de RYC sin honorarios), son doce personas. Cada una ocupa un solo puesto: Jeremy es Developer; Brian, Scrum Master; QA1 y QA2 son profesionales de pruebas. Las **2.184 h brutas remuneradas equivalen a 5,46 personas a tiempo completo durante diez semanas**. Los perfiles de experiencia son supuestos del puesto representado, no acreditan experiencia real de los estudiantes.
 
 | Código | Puesto y experiencia supuesta | Horas brutas reservadas |
 | --- | --- | --- |
-| LT | Líder técnico/full stack senior, ≥5 años: arquitectura, seguridad, revisión e integración. | 252 |
+| D7 | **Jeremy Rodríguez Esquivel — Developer.** Perfil senior supuesto, ≥5 años: desarrollo, arquitectura, seguridad, revisión e integración. Prepara la guía T103 y la evidencia de entrega T104. | 272 |
 | D1 | Full stack intermedio, 2–4 años: Laravel, Livewire, SQL y pruebas. | 248 |
 | D2 | Full stack intermedio, 2–4 años: formularios, portal y archivos privados. | 240 |
 | D3 | Full stack intermedio, 2–4 años: componentes, integración y validaciones. | 256 |
-| D4 | Full stack senior y DevOps, ≥5 años en desarrollo y ≥4 en despliegue, correo, persistencia y restauración; una sola persona. | 292 |
+| D4 | Developer senior con experiencia en infraestructura: ≥5 años en desarrollo y ≥4 en despliegue, correo, persistencia y restauración. | 292 |
 | D5 | Full stack intermedio, 2–4 años: administración, agenda y pruebas. | 232 |
 | D6 | Full stack senior, ≥5 años: permisos, pagos, XML e integración; refuerzo parcial para completar páginas sin repartirlas entre sprints. | 272 |
-| QSM | **Scrum Master ficticio** y QA, ≥3 años en pruebas y facilitación Scrum; **único Scrum Master del escenario** (facilita Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective, coordina la atención de impedimentos y vigila el WIP y la DoD), en una sola bolsa junto con T094, T096 y T099. | 184 |
+| SM | **Brian Rodríguez Pérez — Scrum Master.** Perfil supuesto, ≥3 años en facilitación Scrum: ayuda a aplicar el marco, atiende impedimentos, facilita los eventos y da seguimiento a acuerdos. No ejecuta programación ni pruebas de QA. | 160 |
+| QA1 | QA intermedio, ≥3 años: pruebas de recorridos, integración y reglas comerciales; ejecuta T094, T096 y T099. | 84 |
 | QA2 | QA intermedio, ≥3 años: aislamiento, archivos y recorridos integrales. | 84 |
 | UX | Diseño UX/UI intermedio, ≥2 años: formularios, accesibilidad y revisión de uso. | 44 |
-| PO | Product Owner/analista, ≥3 años: negocio, prioridades, guía y aceptación. | 116 |
 
-D6 refuerza la concentración de trabajo al entregar páginas completas. LT, D4 y D6 atienden arquitectura, permisos, revisión de dinero y XML de mayor riesgo. Los perfiles intermedios implementan formularios, órdenes y cálculos con revisión técnica; revisión y pruebas están incluidas en sus estimaciones. Esta combinación es una solución factible, sin afirmar que sea el equipo mínimo.
+**César Rodríguez Corrales — PO y dueño de RYC:** define y comunica el objetivo del producto, ordena el Product Backlog y responde por su valor y las decisiones de aceptación. Su tiempo es un **aporte de RYC sin honorarios**; no ocupa otra plaza remunerada de analista. Para el ejercicio se conserva una disponibilidad supuesta de **20 h por sprint, 100 h en total**, para decisiones, refinamiento y eventos, sujeta a confirmación en una ejecución real. Se registra aparte y no se suma a la capacidad técnica contratada ni se utiliza para asignarle tareas de programación o pruebas. Jeremy y los otros ejecutores técnicos preparan la evidencia; Brian facilita su revisión para que César decida.
+
+D7, D4 y D6 aportan experiencia senior en arquitectura, permisos, dinero y XML. Los otros desarrolladores implementan y prueban sus funciones con revisión técnica; QA1 y QA2 realizan las comprobaciones independientes asignadas. Jeremy tiene un único rol, Developer; Brian, Scrum Master. La especialidad técnica de un desarrollador no añade otro puesto ni otra bolsa. [Responsabilidades de Scrum](https://scrumguides.org/scrum-guide.html).
 
 #### Disponibilidad y carga por sprint
 
-Máximo **80 h brutas por persona y sprint**: 80% planificable y 20% para coordinación, ceremonias e interrupciones. La fórmula fija una **bolsa mínima**, no siempre la bolsa finalmente reservada: **máximo entre continuidad y carga P ÷ 0,8, redondeado hacia arriba a bloques de 4 h**. Continuidad: LT/D4/D6, 16 h por sprint; los otros desarrolladores, 8 h y 16 h en S5; QSM, 32 h; PO, 20 h; UX, 24 h en S1, 4 h en S2–S4 y 8 h en S5. QA2 se reserva cuando tiene tareas.
+Máximo **80 h brutas por persona y sprint**. En los **puestos técnicos**, el 80% es planificable y el 20% cubre coordinación, ceremonias e interrupciones. Su bolsa mínima es el máximo entre continuidad y carga P ÷ 0,8, redondeado hacia arriba a bloques de 4 h. Continuidad: D7/D4/D6, 16 h por sprint; los otros desarrolladores, 8 h y 16 h en S5; UX, 24 h en S1, 4 h en S2–S4 y 8 h en S5. QA1 y QA2 se reservan cuando tienen tareas. **SM tiene 32 h brutas por sprint, 160 h en total, dedicadas íntegramente a facilitación y seguimiento; se excluyen de la capacidad técnica y no reciben otra reserva del 20%.**
 
 La tabla de disponibilidad conserva estas bolsas superiores al mínimo tras redistribuir H06. La diferencia es disponibilidad adicional para apoyo, continuidad y cierre, ya contratada en el escenario:
 
@@ -2785,33 +2788,33 @@ La tabla de disponibilidad conserva estas bolsas superiores al mínimo tras redi
 | D3 — S5 | 20 | 36 | 16 |
 | D6 — S5 | 16 | 28 | 12 |
 
-Las **52 h brutas de diferencia ya forman parte de las 2.220 h brutas y del presupuesto**; no se agregan otra vez. El reparto 80%/20% se aplica una sola vez a las bolsas reservadas. Al trasladar H06 a S5, las horas brutas de D1 (16 h), D3 (20 h) y D6 (12 h) pasan de S4 a S5 con su disponibilidad de continuidad y cierre; además, D3 cede 4 h brutas a D2, que pasa de 236 a 240 h, y D3 pasa de 260 a 256 h. No cambian las bolsas finales ni sus costos.
+Las **52 h brutas de diferencia ya forman parte de las 2.184 h brutas remuneradas y del presupuesto**; no se agregan otra vez. D1, D3 y D6 conservan la disponibilidad adicional de continuidad y cierre. En S5, D7 reserva 36 h brutas para T103/T104 y QA1, 56 h para T096/T099; en S4, QA1 reserva 28 h para T094. La bolsa de SM es independiente de esas pruebas.
 
-Los profesionales deben estar disponibles en sus bloques; una bolsa parcial no autoriza superponer actividades. D4 combina infraestructura y desarrollo sin duplicar horas. QSM actúa como único Scrum Master en los cinco sprints: en S1–S3 dedica su bolsa de 32 h brutas por sprint a facilitación, seguimiento del tablero, verificación de la DoD y preparación de pruebas; en S4 ejecuta además T094 (14 h base / 22 h P) y en S5 ejecuta T096 y T099 (28 h base / 42 h P) dentro de sus 56 h brutas reservadas.
+Las bolsas parciales exigen disponibilidad en los bloques asignados y no permiten tareas simultáneas. QA1 ejecuta T094 en S4 (14 h base / 22 h P), y T096/T099 en S5 (28 h base / 42 h P). Jeremy (D7) prepara T103/T104 en S5 (18 h base / 28 h P); César (PO) decide la aceptación y Brian (SM) facilita la revisión. Se conservan los bloques y las dependencias. QA2 ya tiene 48 h P en S5; sumar las 42 h P de QA1 superaría las 64 h técnicas máximas de una persona por sprint. Por eso se reserva QA1 por separado. Las 160 h de Brian cubren su función de Scrum Master, sin programación ni QA.
 
 | Persona | S1 (h) | S2 (h) | S3 (h) | S4 (h) | S5 (h) | Total (h) |
 | --- | --- | --- | --- | --- | --- | --- |
-| LT | 60 | 80 | 56 | 40 | 16 | 252 |
+| D7 | 60 | 80 | 56 | 40 | 36 | 272 |
 | D1 | 56 | 76 | 64 | 20 | 32 | 248 |
 | D2 | 44 | 76 | 52 | 48 | 20 | 240 |
 | D3 | 56 | 80 | 68 | 16 | 36 | 256 |
 | D4 | 80 | 80 | 68 | 48 | 16 | 292 |
 | D5 | 56 | 80 | 56 | 24 | 16 | 232 |
 | D6 | 68 | 80 | 60 | 36 | 28 | 272 |
-| QSM | 32 | 32 | 32 | 32 | 56 | 184 |
+| SM | 32 | 32 | 32 | 32 | 32 | 160 |
+| QA1 | 0 | 0 | 0 | 28 | 56 | 84 |
 | QA2 | 0 | 0 | 0 | 24 | 60 | 84 |
 | UX | 24 | 4 | 4 | 4 | 8 | 44 |
-| PO | 20 | 20 | 20 | 20 | 36 | 116 |
 
-| Sprint | Tareas únicas | Base (h) | P reservado (h) | Disponibilidad bruta (h) | Capacidad al 80% (h) | Libre tras P (h) |
+| Sprint | Tareas únicas | Base (h) | P reservado (h) | Disponibilidad bruta total (h) | Capacidad técnica al 80%, sin SM (h) | Libre técnico tras P (h) |
 | --- | --- | --- | --- | --- | --- | --- |
-| S1 | 26 | 216 | 342 | 496 | 396,8 | 54,8 |
-| S2 | 29 | 262 | 434 | 608 | 486,4 | 52,4 |
-| S3 | 24 | 206 | 330 | 480 | 384,0 | 54,0 |
-| S4 | 15 | 130 | 204 | 312 | 249,6 | 45,6 |
-| S5 | 11 | 112 | 172 | 324 | 259,2 | 87,2 |
+| S1 | 26 | 216 | 342 | 476 | 355,2 | 13,2 |
+| S2 | 29 | 262 | 434 | 588 | 444,8 | 10,8 |
+| S3 | 24 | 206 | 330 | 460 | 342,4 | 12,4 |
+| S4 | 15 | 130 | 204 | 320 | 230,4 | 26,4 |
+| S5 | 11 | 112 | 172 | 340 | 246,4 | 74,4 |
 
-**2.220 h brutas** proporcionan **1.776,0 h planificables** para **1.482 h desfavorables**: quedan **294,0 h planificables de apoyo/ajustes**, además de **444,0 h reservadas para coordinación e interrupciones**. Se paga la disponibilidad completa; estas bolsas no se descuentan otra vez.
+**2.184 h brutas remuneradas = 2.024 h de puestos técnicos + 160 h de Scrum Master**. Los puestos técnicos aportan **1.619,2 h planificables** para **1.482 h P**, dejando **137,2 h técnicas de apoyo/ajustes** y **404,8 h de coordinación e interrupciones**. Las 160 h de SM cubren exclusivamente facilitación. Todas están incluidas una sola vez en el costo. Las 100 h supuestas de César (PO) permanecen como aporte del negocio, fuera de la capacidad contratada.
 
 #### Secuencia, capacidad y sensibilidad del plazo
 
@@ -2821,33 +2824,33 @@ La cadena técnica sin esperas suma **116 h base y 180 h desfavorables**. Con bl
 
 | Riesgo | Respuesta dentro de cinco sprints | Responsable |
 | --- | --- | --- |
-| Esfuerzo superior al desfavorable o espera no prevista | Usar apoyo disponible y revisar secuencia, alcance o recursos mediante decisión explícita; no declarar trabajo pendiente como terminado. | LT/PO |
-| Especialista ausente o bloque parcial no disponible | Confirmar disponibilidades y sustitución con la misma competencia; recalcular secuencia y costo. | QSM/LT |
-| Decisión pendiente de César | Resolver consultas concretas y registrar el supuesto; no inventar una aprobación. | PO |
+| Esfuerzo superior al desfavorable o espera no prevista | Usar apoyo disponible y revisar secuencia, alcance o recursos mediante decisión explícita; no declarar trabajo pendiente como terminado. | D7/PO |
+| Especialista ausente o bloque parcial no disponible | Confirmar disponibilidades y sustitución con la misma competencia; recalcular secuencia y costo. | SM/D7 |
+| Decisión pendiente de César (PO) | D7 prepara alternativas y SM coordina la consulta; conservar el pendiente sin inventar una aprobación. | SM/D7 |
 | Tarifas o infraestructura mayores | Contrastar cotizaciones y consumo; utilizar contingencia solo contra el riesgo correspondiente. | D4/PO |
-| Permisos, archivos o restauración fallan | Corregir y repetir los casos antes de T104; conservar los resultados simulados identificados. | LT/QSM/QA2/D4 |
+| Permisos, archivos o restauración fallan | Corregir y repetir los casos antes de T104; conservar los resultados simulados identificados. | D7/QA1/QA2/D4 |
 
 ### Presupuesto del proyecto simulado
 
 #### Tarifas profesionales y costo del equipo
 
-**CRC, antes de impuestos.** Son bloques de servicios profesionales y tarifas académicas, no salarios de Brian/Jeremy ni cotizaciones oficiales. Una relación laboral exigiría sus cargas y provisiones. Las bolsas recomendadas cubren el escenario desfavorable y se reservan desde el inicio; no dependen de contratar a una persona desconocida cuando aparezca el problema.
+**CRC, antes de impuestos.** Son bloques y tarifas académicas de servicios profesionales. **Jeremy (D7, Developer) y Brian (SM, Scrum Master) están presupuestados por un único puesto cada uno.** No se afirma contratación ni pago real. César (PO) aporta su tiempo sin honorarios. La disponibilidad recomendada cubre P desde el inicio; una relación laboral real exigiría sus cargas y provisiones.
 
 | Persona | Horas base comparativas | Horas reservadas para P | Rango supuesto/h | Tarifa de referencia/h | Costo reservado |
 | --- | --- | --- | --- | --- | --- |
-| LT | 164 | 252 | ₡10.000–₡16.000 | ₡12.000 | ₡3.024.000 |
+| D7 | 172 | 272 | ₡10.000–₡16.000 | ₡12.000 | ₡3.264.000 |
 | D1 | 164 | 248 | ₡6.000–₡10.000 | ₡8.000 | ₡1.984.000 |
 | D2 | 164 | 240 | ₡6.000–₡10.000 | ₡8.000 | ₡1.920.000 |
 | D3 | 164 | 256 | ₡6.000–₡10.000 | ₡8.000 | ₡2.048.000 |
 | D4 | 192 | 292 | ₡10.000–₡16.000 | ₡12.000 | ₡3.504.000 |
 | D5 | 160 | 232 | ₡6.000–₡10.000 | ₡8.000 | ₡1.856.000 |
 | D6 | 172 | 272 | ₡10.000–₡16.000 | ₡12.000 | ₡3.264.000 |
-| QSM | 164 | 184 | ₡6.000–₡10.000 | ₡8.000 | ₡1.472.000 |
+| SM | 160 | 160 | ₡6.000–₡10.000 | ₡8.000 | ₡1.280.000 |
+| QA1 | 56 | 84 | ₡6.000–₡10.000 | ₡8.000 | ₡672.000 |
 | QA2 | 56 | 84 | ₡6.000–₡10.000 | ₡8.000 | ₡672.000 |
 | UX | 44 | 44 | ₡6.000–₡10.000 | ₡8.000 | ₡352.000 |
-| PO | 104 | 116 | ₡8.000–₡14.000 | ₡10.000 | ₡1.160.000 |
 
-**Capacidad para el esfuerzo base: ₡14.704.000. Refuerzo para cubrir P: ₡6.552.000. Equipo reservado recomendado: ₡21.256.000.** D4 incluye DevOps; D6 es una persona adicional con su propia bolsa. No se duplican funciones ni horas. Las tarifas de D6 usan el mismo rango académico de los perfiles senior, sin afirmar una nueva cotización.
+**Capacidad para el esfuerzo base: ₡14.176.000. Refuerzo para P: ₡6.640.000. Equipo reservado recomendado: ₡20.816.000. Jeremy (D7): 272 h × ₡12.000 = ₡3.264.000. Brian (SM): 160 h × ₡8.000 = ₡1.280.000.** QA1 y QA2 tienen 84 h y ₡672.000 cada uno, por trabajos distintos y sin solapamientos personales. La comparación base reserva 172 h de D7, 160 h de SM y 56 h de QA1; conserva las bolsas de los demás perfiles. El aumento frente a la propuesta de rol combinado es ₡576.000 de equipo: ₡384.000 al separar Scrum Master/QA y ₡192.000 para que D7 prepare T104. No se duplican horas ni pagos por títulos.
 
 #### Infraestructura y operación prevista
 
@@ -2870,13 +2873,13 @@ Se propone **un presupuesto a autorizar**, con el refuerzo de capacidad identifi
 
 | Componente | Referencia base | Refuerzo para cubrir P | Recomendado |
 | --- | --- | --- | --- |
-| Equipo profesional | ₡14.704.000 | ₡6.552.000 | **₡21.256.000** |
+| Equipo profesional | ₡14.176.000 | ₡6.640.000 | **₡20.816.000** |
 | Infraestructura | ₡85.000 | ₡0 | **₡85.000** |
-| Subtotal | ₡14.789.000 | ₡6.552.000 | **₡21.341.000** |
-| Contingencia financiera del 15% | ₡2.218.350 | ₡982.800 | **₡3.201.150** |
-| Total antes de impuestos | ₡17.007.350 | ₡7.534.800 | **₡24.542.150** |
+| Subtotal | ₡14.261.000 | ₡6.640.000 | **₡20.901.000** |
+| Contingencia financiera del 15% | ₡2.139.150 | ₡996.000 | **₡3.135.150** |
+| Total antes de impuestos | ₡16.400.150 | ₡7.636.000 | **₡24.036.150** |
 
-El 20% de disponibilidad ya está incluido en las bolsas. El refuerzo cubre la diferencia de capacidad entre Base y P. La contingencia financiera del 15% atiende variaciones de tarifas, servicios u otros costos no incluidos; no vuelve a cobrar las mismas horas desfavorables ni el mismo 20%. No representa un nivel estadístico de confianza. [Criterio general de presupuesto base, incertidumbre y contingencia](https://www.gov.uk/government/publications/cost-estimating-guidance/cost-estimating-guidance).
+El 20% de los puestos técnicos ya está incluido en sus bolsas; SM tiene su propia dedicación íntegra de facilitación. El refuerzo cubre la diferencia de capacidad entre Base y P. La contingencia financiera del 15% atiende variaciones de tarifas, servicios u otros costos no incluidos; no vuelve a cobrar las mismas horas desfavorables ni el mismo 20%. No representa un nivel estadístico de confianza. [Criterio general de presupuesto base, incertidumbre y contingencia](https://www.gov.uk/government/publications/cost-estimating-guidance/cost-estimating-guidance).
 
 El favorable reduce esfuerzo, pero no es la base recomendada para comprometer un plazo fijo. Con las bolsas reservadas se paga la disponibilidad acordada aunque se utilicen menos horas; reducirla o liberar dinero exige revisar el acuerdo y el riesgo del plazo. La inversión real de RYC queda por confirmar; el ejercicio no afirma que el negocio haya autorizado el desembolso.
 
@@ -2884,19 +2887,19 @@ El favorable reduce esfuerzo, pero no es la base recomendada para comprometer un
 
 | Tarifa | Equipo | Infraestructura | Contingencia 15% | Total antes de impuestos |
 | --- | --- | --- | --- | --- |
-| Inferior | ₡16.816.000 | ₡85.000 | ₡2.535.150 | ₡19.436.150 |
-| Referencia | ₡21.256.000 | ₡85.000 | ₡3.201.150 | ₡24.542.150 |
-| Superior | ₡27.560.000 | ₡85.000 | ₡4.146.750 | ₡31.791.750 |
+| Inferior | ₡16.448.000 | ₡85.000 | ₡2.479.950 | ₡19.012.950 |
+| Referencia | ₡20.816.000 | ₡85.000 | ₡3.135.150 | ₡24.036.150 |
+| Superior | ₡26.856.000 | ₡85.000 | ₡4.041.150 | ₡30.982.150 |
 
 | Sprint | Equipo reservado | Infraestructura | Contingencia | Presupuesto recomendado |
 | --- | --- | --- | --- | --- |
-| S1 | ₡4.840.000 | ₡25.000 | ₡729.750 | ₡5.594.750 |
-| S2 | ₡5.864.000 | ₡25.000 | ₡883.350 | ₡6.772.350 |
-| S3 | ₡4.616.000 | ₡25.000 | ₡696.150 | ₡5.337.150 |
-| S4 | ₡3.032.000 | ₡0 | ₡454.800 | ₡3.486.800 |
-| S5 | ₡2.904.000 | ₡10.000 | ₡437.100 | ₡3.351.100 |
+| S1 | ₡4.640.000 | ₡25.000 | ₡699.750 | ₡5.364.750 |
+| S2 | ₡5.664.000 | ₡25.000 | ₡853.350 | ₡6.542.350 |
+| S3 | ₡4.416.000 | ₡25.000 | ₡666.150 | ₡5.107.150 |
+| S4 | ₡3.056.000 | ₡0 | ₡458.400 | ₡3.514.400 |
+| S5 | ₡3.040.000 | ₡10.000 | ₡457.500 | ₡3.507.500 |
 
-La distribución suma **₡24.542.150** antes de impuestos, con los mismos **₡85.000** de infraestructura y contingencia del 15%. La preparación de páginas completas requiere D6 y nuevas bolsas por sprint; las 926 h base y las 1.482 h desfavorables del alcance se conservan.
+La distribución suma **₡24.036.150** antes de impuestos, incluidos **₡85.000** de infraestructura y 15% de contingencia. Son ₡662.400 más que la propuesta local de roles combinados (₡23.373.750), por separar la facilitación de QA y reasignar T104. Frente al plan publicado anterior (₡24.542.150), la diferencia es ₡506.000 menos. Se conservan las 105 tareas, las 926 h base, las 1.482 h P y las entregas en cinco sprints.
 
 ### Supuestos, dependencias y riesgos de la estimación
 
@@ -2904,7 +2907,7 @@ Las **12 historias principales** organizan la documentación; H05, H07, H09 y H1
 
 Los principales riesgos son la dependencia de permisos por sede (H09.3), la verificación de dinero (H12.1 y H07.2), la custodia de XML/PDF (H12.3), las aprobaciones de César y la integración necesaria para publicar servicios. Algunas historias pequeñas dependen de tareas que se completan antes, dentro de otras historias o como componentes comunes; eso no implica duplicar esfuerzo. Las dependencias del backlog técnico de Semana 5 y las asignaciones de esta semana conservan la secuencia técnica de referencia.
 
-El ejercicio de clase **N08/N10: 16 puntos, 2 Sprints y ₡240.000** corresponde solo a dos funcionalidades y a supuestos de dos integrantes. **N08 no equivale a toda H09**, porque H09 incluye cuentas autorizadas e historiales; los importes y la velocidad del ejercicio parcial no sustituyen el plan completo de once profesionales hipotéticos.
+El ejercicio de clase **N08/N10: 16 puntos, 2 Sprints y ₡240.000** corresponde solo a dos funcionalidades y a supuestos de dos integrantes. **N08 no equivale a toda H09**, porque H09 incluye cuentas autorizadas e historiales; los importes y la velocidad del ejercicio parcial no sustituyen el plan completo de once puestos remunerados y César como PO sin honorarios.
 
 ### Capacidad y cierre en cinco sprints
 
@@ -2918,7 +2921,7 @@ Los **124 puntos** expresan tamaño relativo; 124 ÷ 5 = **24,8 puntos por sprin
 | Base | 926 | Hora efectiva 318 de 320, en S5 | Cabe en cinco sprints con las bolsas reservadas (2 h de margen). |
 | Desfavorable | 1.482 | Hora efectiva 320 de 320, en S5 | Cabe al límite en cinco sprints con las bolsas reservadas (0 h de margen). |
 
-**Plan recomendado:** once profesionales parciales, **2.220 h brutas y 1.776,0 h planificables**, con presupuesto de **₡24.542.150 antes de impuestos**. La referencia base de **₡17.007.350** permite comparar el refuerzo; no se añade al recomendado.
+**Plan recomendado:** once puestos remunerados, incluidos Jeremy (D7, Developer) y Brian (SM, Scrum Master), más César (PO) sin honorarios. **2.184 h brutas remuneradas; 1.619,2 h técnicas planificables y 160 h de facilitación SM**, con presupuesto de **₡24.036.150 antes de impuestos**. La referencia base de **₡16.400.150** permite comparar el refuerzo; no se añade al recomendado. El aporte supuesto de PO se registra aparte.
 
 Las dependencias de construcción revisadas permiten trabajar en paralelo sobre modelos comunes, sin eliminar aceptación comercial, pagos previos, permisos ni validaciones. Cada página se acepta al terminar sus funciones y componentes. Los resúmenes esperan sus fuentes de datos. La factibilidad depende de las horas, competencias y disponibilidad declaradas; cualquier desviación que las exceda requiere una respuesta justificada dentro del plazo.
 
@@ -2928,14 +2931,14 @@ Los cinco sprints conservan sus fechas de referencia. Las cuatro partes de H05, 
 
 | Sprint | Fechas previstas | Incremento principal | Historias completas | Puntos | Presupuesto recomendado |
 | --- | --- | --- | --- | --- | --- |
-| **S1** | 10–23 sep. 2026 | Base técnica, acceso completo, landing y catálogos | H01, H02, H03, H04, H08, H11 | **28** | ₡5.594.750 |
-| **S2** | 24 sep.–7 oct. 2026 | Clientes, cobros y documentos completos | H09, H12 | **42** | ₡6.772.350 |
-| **S3** | 8–21 oct. 2026 | Agenda y atención administrativa completas | H07, H10 | **28** | ₡5.337.150 |
-| **S4** | 22 oct.–4 nov. 2026 | Panel del cliente completo y respaldos | H05 | **18** | ₡3.486.800 |
-| **S5** | 5–18 nov. 2026 | Pagos y documentos, validación integral y cierre | H06 (más tareas comunes T095–T097, T099 y T103–T105) | **8** | ₡3.351.100 |
-| **Total** | **10 semanas** | **105 tareas únicas, completas y contadas una vez** | **12 historias principales, 16 subdivisiones y 13 páginas** | **124** | **₡24.542.150** |
+| **S1** | 10–23 sep. 2026 | Base técnica, acceso completo, landing y catálogos | H01, H02, H03, H04, H08, H11 | **28** | ₡5.364.750 |
+| **S2** | 24 sep.–7 oct. 2026 | Clientes, cobros y documentos completos | H09, H12 | **42** | ₡6.542.350 |
+| **S3** | 8–21 oct. 2026 | Agenda y atención administrativa completas | H07, H10 | **28** | ₡5.107.150 |
+| **S4** | 22 oct.–4 nov. 2026 | Panel del cliente completo y respaldos | H05 | **18** | ₡3.514.400 |
+| **S5** | 5–18 nov. 2026 | Pagos y documentos, validación integral y cierre | H06 (más tareas comunes T095–T097, T099 y T103–T105) | **8** | ₡3.507.500 |
+| **Total** | **10 semanas** | **105 tareas únicas, completas y contadas una vez** | **12 historias principales, 16 subdivisiones y 13 páginas** | **124** | **₡24.036.150** |
 
-**Equilibrio de la distribución.** S1 entrega el acceso y los catálogos (28 puntos). S2 concentra H09 y H12 completas (21 puntos cada una) para habilitar permisos por sede, cobros y documentos antes de la atención de S3. Es el sprint de mayor carga técnica con 434 h desfavorables sobre 486,4 h planificables. S3 combina agenda y atención (28 puntos), fuentes de datos para el Panel del cliente de S4 (18). S5 entrega H06 (8) y dedica 118 de sus 172 h desfavorables a regresión, guía, aceptación y cierre, actividades comunes sin puntos propios. La capacidad depende de las bolsas por perfil y del orden de las tareas. Se conserva el reparto vigente mientras se evalúa cualquier cambio de esa secuencia.
+**Equilibrio de la distribución.** S1 entrega el acceso y los catálogos (28 puntos). S2 concentra H09 y H12 completas (21 puntos cada una) para habilitar permisos por sede, cobros y documentos antes de la atención de S3. Es el sprint de mayor carga técnica con 434 h desfavorables sobre 444,8 h técnicas planificables (10,8 h libres). S3 combina agenda y atención (28 puntos), fuentes de datos para el Panel del cliente de S4 (18). S5 entrega H06 (8) y dedica 118 de sus 172 h desfavorables a regresión, guía, aceptación y cierre, actividades comunes sin puntos propios. La capacidad depende de las bolsas por perfil y del orden de las tareas. Se conserva el reparto vigente mientras se evalúa cualquier cambio de esa secuencia.
 
 #### Seguimiento de puntos aceptados
 
@@ -2966,7 +2969,7 @@ Esta sección aplica la guía de Semana 7 —diapositivas 16 y 17 del archivo, n
 
 ### Plan de Comunicaciones
 
-Brian y Jeremy elaboran y revisan el expediente real. Los once profesionales de [Semana 6](#puestos-experiencia-y-dedicación) representan la ejecución técnica hipotética; sus reuniones y avances no se presentan como hechos observados. Las frecuencias siguientes son acuerdos de trabajo propuestos para el ejercicio, sujetos a disponibilidad cuando interviene una persona externa.
+Brian y Jeremy elaboran y revisan el expediente real y representan SM y D7 dentro del equipo remunerado. César es PO sin honorarios; junto con los once puestos de [Semana 6](#puestos-experiencia-y-dedicación), integra el equipo del escenario. Las reuniones y avances supuestos no se presentan como hechos observados. Las consultas académicas reales se coordinan según disponibilidad; no acreditan las 100 h de participación del PO previstas para una ejecución profesional.
 
 #### Interesados y comunicaciones académicas
 
@@ -2975,36 +2978,36 @@ Se reutiliza el poder/interés del [registro de Semana 2](#registro-de-interesad
 | Interesado — poder/interés | Información y momento | Canal | Responsable de comunicar | Evidencia |
 | --- | --- | --- | --- | --- |
 | Brian y Jeremy — 4/5 | Avance del expediente, revisión y dudas en cada jornada coordinada; sincronización de 10–15 min. | Reunión breve y GitHub para decisiones. | El autor de cada cambio; el otro integrante revisa. | Commit, diferencia y observaciones resueltas. |
-| César — 5/5 | Reglas y dudas de negocio: consulta semanal propuesta de 20 min; revisión de incremento al cierre del sprint, unos 30 min, según disponibilidad. | WhatsApp o conversación acordada; resumen en Git. | Brian coordina; Jeremy registra conclusiones y pendientes. | Fecha, asunto, respuesta y efecto en historias o tareas. |
+| César — 5/5 | Información para el expediente: consulta semanal propuesta de 20 min y revisión de supuestos al cierre del sprint, unos 30 min, según disponibilidad. Estos contactos académicos no representan toda la dedicación de PO del escenario. | WhatsApp o conversación acordada; resumen en Git. | Brian coordina; Jeremy registra conclusiones y pendientes. | Fecha, asunto, respuesta y efecto en historias o tareas. |
 | Yesenia Calvo Araya — 5/5, propuesta | Entregables y dudas sobre instrucciones durante la clase y en las fechas que indique. | Clase y enlace al expediente en GitHub; otro canal solo cuando lo indique. | Brian y Jeremy. | Entrega versionada y retroalimentación registrada. |
 
 #### Comunicación del escenario profesional
 
-PO es el analista/Product Owner del caso; QSM es el **único Scrum Master ficticio** del escenario y combina esa facilitación Scrum con aseguramiento de calidad; D4 combina desarrollo senior y DevOps. Estos códigos identifican profesionales hipotéticos, no reemplazan a los autores del expediente.
+**PO es César Rodríguez Corrales**, sin honorarios; **D7 es Jeremy Rodríguez Esquivel**, Developer; **SM es Brian Rodríguez Pérez**, único Scrum Master. D1–D6 son otros desarrolladores; QA1 y QA2 son profesionales de pruebas y UX se ocupa del diseño de uso. Cada persona tiene un puesto y una sola bolsa. Brian y Jeremy también son los autores reales del expediente.
 
 | Interesado — poder/interés | Información y momento | Canal del escenario | Responsable previsto |
 | --- | --- | --- | --- |
-| Equipo profesional — 4/5 | Tareas, dependencias, bloques y bloqueos: Daily de hasta 15 min cuando haya trabajo activo; Planning, Review y Retrospective por sprint. | Tablero, repositorio y reunión del escenario. | QSM facilita; cada ejecutor actualiza su trabajo; PO prioriza. |
-| Clientes particulares — 2/4 | Condiciones y recorridos del portal cuando se validen necesidades; comunicación comercial según Semana 3. | Consulta coordinada por César; WhatsApp y portal opcional en el caso. | César y PO. |
-| Empresas clientes — 3/5 | Consulta por empresa, sedes, documentos y permisos cuando se valide el alcance. | Consulta con representante; resumen de requisitos en el expediente. | PO con César. |
-| Contactos de empresas — 3/5 | Coordinación de visitas y acceso por sede al revisar esos recorridos. | Conversación acordada; WhatsApp en la operación representada. | César y PO. |
-| Proveedores de productos — 2/2 | Identificación de productos cuando falten datos para el catálogo. | Documentación del proveedor o consulta puntual. | César aporta o confirma datos; PO registra la necesidad. |
+| Equipo profesional — 4/5 | Tareas, dependencias, bloques y bloqueos: Daily de hasta 15 min cuando haya trabajo activo; Planning, Review y Retrospective por sprint. | Tablero, repositorio y reunión del escenario. | SM facilita; cada ejecutor actualiza su trabajo; PO prioriza. |
+| Clientes particulares — 2/4 | Condiciones y recorridos del portal cuando se validen necesidades; comunicación comercial según Semana 3. | Consulta coordinada por César; WhatsApp y portal opcional en el caso. | César (PO), con apoyo de D7. |
+| Empresas clientes — 3/5 | Consulta por empresa, sedes, documentos y permisos cuando se valide el alcance. | Consulta con representante; resumen de requisitos en el expediente. | César (PO), con apoyo de D7. |
+| Contactos de empresas — 3/5 | Coordinación de visitas y acceso por sede al revisar esos recorridos. | Conversación acordada; WhatsApp en la operación representada. | César (PO), con apoyo de D7. |
+| Proveedores de productos — 2/2 | Identificación de productos cuando falten datos para el catálogo. | Documentación del proveedor o consulta puntual. | César (PO) confirma datos y registra la necesidad con apoyo de D7. |
 | Alojamiento/infraestructura — 2/2 | Condiciones técnicas, consumo, incidencias y restauración al preparar el entorno o detectar un problema. | Documentación, consola y soporte del servicio. | D4; PO comunica cualquier efecto en costo o plazo. |
-| Entidades reguladoras aplicables — 5/2 | Requisitos que afecten datos o documentos, antes de decidir sobre ellos. | Fuentes oficiales y consulta por el canal que corresponda. | PO y César identifican lo aplicable; el equipo conserva la referencia. |
+| Entidades reguladoras aplicables — 5/2 | Requisitos que afecten datos o documentos, antes de decidir sobre ellos. | Fuentes oficiales y consulta por el canal que corresponda. | César (PO) identifica lo aplicable con apoyo del equipo; se conserva la referencia. |
 
 #### Canales, respuestas y registro de decisiones
 
 - **Registro común:** este README reúne requisitos, acuerdos y tablero; Git conserva sus versiones. Una conversación relevante se resume aquí con fecha, autor, asunto, decisión y referencias H/T afectadas.
 - **Respuesta interna propuesta:** revisar mensajes o comentarios en la siguiente jornada de trabajo, con objetivo de un día hábil del escenario. Un bloqueo que amenace la DoD, el presupuesto o S5 se registra y comunica en la misma jornada.
-- **Personas externas:** no se presume un plazo de respuesta de César, la docente o proveedores. PO prepara la consulta y reitera en el siguiente contacto acordado; mientras falte una decisión necesaria, la dependencia se mantiene pendiente. El silencio no significa aprobación.
+- **Disponibilidad y consultas:** en el escenario, César asume la disponibilidad de PO indicada en Semana 6; una ejecución real requiere confirmarla. Para consultas académicas al negocio, la docente o proveedores no se presume un plazo de respuesta. D7 prepara las dudas técnicas y SM coordina su seguimiento con César; mientras falte una decisión necesaria, la dependencia sigue pendiente. El silencio no significa aprobación.
 - **Cambios:** antes de aplicar un ajuste, registrar su efecto en alcance, dependencias, personas, costo y cinco sprints. No cambiar reglas comerciales por un mensaje sin confirmación ni registrar una aceptación inexistente.
-- **Reuniones y tiempo:** coordinación y ceremonias utilizan el 20% ya reservado; no añaden horas ni tareas T nuevas. Los especialistas parciales intervienen cuando tienen trabajo activo o se requiere su criterio.
+- **Reuniones y tiempo:** los puestos técnicos cubren coordinación y ceremonias con el 20% ya reservado. Brian (SM) dedica su bolsa de 160 h a facilitar y atender impedimentos; no se suma otro 20% sobre ella. César utiliza su aporte supuesto de PO, registrado aparte. Los especialistas parciales intervienen cuando tienen trabajo activo o se requiere su criterio.
 - **Información compartida:** el expediente público utiliza datos ficticios; las consultas del negocio se resumen sin publicar datos personales, comprobantes ni credenciales.
 
 #### Escalamiento de impedimentos y conflictos
 
 1. El responsable registra el bloqueo en la tarjeta: fecha, causa, H/T afectadas, impacto y siguiente acción. La tarjeta permanece en su columna y cuenta para el WIP.
-2. QSM coordinaría la resolución del impedimento; LT revisaría lo técnico y PO, prioridades o requisitos. Brian y Jeremy documentan esa representación.
+2. SM coordinaría la resolución del impedimento; D7 revisaría lo técnico y PO, prioridades o requisitos. Brian y Jeremy documentan esa representación.
 3. Una regla de negocio se consulta con César; una instrucción académica, con Yesenia. Se conservan las alternativas y la respuesta sin inventar autorizaciones.
 4. Tras la decisión se actualizan tarjeta, requisitos y cálculos afectados. En la retrospectiva se registra al menos una mejora concreta para el siguiente sprint.
 
@@ -3016,7 +3019,7 @@ El tablero y sus tarjetas permanecen en este README. Al representar un cambio se
 
 Se cargan las **seis páginas/historias completas** de [Sprint Backlog 1](#sprint-1-base-técnica-acceso-completo-landing-y-catálogos): **H01, H02, H03, H04, H08, H11**, con **28 puntos**. H04 reúne los dos pasos de recuperación. El sprint contiene **26 tareas únicas, 216 h base y 342 h desfavorables**; los componentes comunes se cuentan una vez. Clientes H09 se entrega completa en S2, no mediante una tarjeta parcial H09.1.
 
-LT identifica al líder técnico; D1–D6 son desarrolladores hipotéticos, con D4 también en DevOps y D6 como refuerzo senior. Brian y Jeremy son autores documentales; las bolsas profesionales están en [Equipo y capacidad](#puestos-experiencia-y-dedicación).
+**D7 es Jeremy**, Developer; **SM es Brian**, único Scrum Master; **PO es César**, sin honorarios. D1–D6, QA1, QA2 y UX completan el escenario. Las bolsas remuneradas figuran en [Equipo y capacidad](#puestos-experiencia-y-dedicación). Los responsables documentales de las tarjetas identifican quién prepara el expediente, no al ejecutor de todas las tareas de la historia.
 
 #### Columnas, límites y responsabilidades
 
@@ -3064,7 +3067,7 @@ Todas las tarjetas comienzan Por hacer. Para pasar a Hecho se comprueban todas l
 
 Presentar RYC y preparar contacto por WhatsApp sin cuenta; el formulario público prepara el mensaje sin guardar una solicitud.
 
-**Tareas propias:** T001, T002. **Profesionales previstos:** D5, LT. **Esfuerzo propio:** 20 h base / 30 h desfavorables.
+**Tareas propias:** T001, T002. **Profesionales previstos:** D5, D7. **Esfuerzo propio:** 20 h base / 30 h desfavorables.
 
 **Componentes comunes:** T083 — WhatsApp. **Criterios:** [Conocer RYC y contactar desde la Landing Page](#historia-h01-conocer-ryc-y-contactar-desde-la-landing-page), más DoD.
 
@@ -3120,7 +3123,7 @@ Solicitar el enlace por correo y guardar la nueva contraseña; ambas páginas, v
 
 Mostrar/copiar UUID y editar nombre/teléfono; conservar correo e ID de solo lectura y la sesión protegida.
 
-**Tareas propias:** T041, T042. **Profesionales previstos:** D1, LT. **Esfuerzo propio:** 10 h base / 16 h desfavorables.
+**Tareas propias:** T041, T042. **Profesionales previstos:** D1, D7. **Esfuerzo propio:** 10 h base / 16 h desfavorables.
 
 **Componentes comunes:** T009 — Verificación de correo; T092 — Menús. **Criterios:** [Consultar y administrar Mi cuenta](#historia-h08-consultar-y-administrar-mi-cuenta), más DoD.
 
@@ -3180,14 +3183,14 @@ Los colores reproducen la matriz de la presentación. Ante igual puntuación se 
 
 | ID | Riesgo: si ocurre X, entonces Y | Categoría | Tipo | P | I | P × I / zona | Dueño propuesto | Fundamento en el expediente |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R01 | Si una decisión necesaria de César no se obtiene antes de la actividad que depende de ella, se bloquearían validaciones o habría retrabajo en reglas comerciales y aceptación. | Negocio | Amenaza | 3 | 3 | **9 — Rojo** | PO | [Restricciones](#contexto-y-restricciones-del-proyecto): César concentra conocimiento y validación; no hay plazo externo de respuesta acordado. |
-| R02 | Si una espera o esfuerzo adicional retrasa la secuencia de cierre, T104–T105 terminarían después de los cinco sprints. | Equipo / planificación | Amenaza | 3 | 3 | **9 — Rojo** | LT | [Secuencia y sensibilidad](#secuencia-capacidad-y-sensibilidad-del-plazo): el caso desfavorable termina en la hora efectiva 320 de 320, sin margen final (0 h). |
-| R03 | Si se implementa o aplica incorrectamente la asociación de cuentas y permisos por sede, una cuenta podría consultar o descargar información ajena. | Técnico | Amenaza | 2 | 3 | **6 — Rojo** | LT | H09.3, T051–T052, T089 y T095; la información empresarial sin sede tiene acceso restringido. |
+| R01 | Si una decisión necesaria de César no se obtiene antes de la actividad que depende de ella, se bloquearían validaciones o habría retrabajo en reglas comerciales y aceptación. | Negocio | Amenaza | 3 | 3 | **9 — Rojo** | SM | [Restricciones](#contexto-y-restricciones-del-proyecto): César concentra conocimiento y validación; no hay plazo externo de respuesta acordado. |
+| R02 | Si una espera o esfuerzo adicional retrasa la secuencia de cierre, T104–T105 terminarían después de los cinco sprints. | Equipo / planificación | Amenaza | 3 | 3 | **9 — Rojo** | D7 | [Secuencia y sensibilidad](#secuencia-capacidad-y-sensibilidad-del-plazo): el caso desfavorable termina en la hora efectiva 320 de 320, sin margen final (0 h). |
+| R03 | Si se implementa o aplica incorrectamente la asociación de cuentas y permisos por sede, una cuenta podría consultar o descargar información ajena. | Técnico | Amenaza | 2 | 3 | **6 — Rojo** | D7 | H09.3, T051–T052, T089 y T095; la información empresarial sin sede tiene acceso restringido. |
 | R04 | Si un pago se confirma dos veces o se descuenta antes de comprobar el dinero, el saldo y la condición de anticipo quedarían incorrectos. | Técnico / negocio | Amenaza | 2 | 3 | **6 — Rojo** | D4 | H12.1, H07.2, T068–T070 y T087; solo dinero confirmado modifica el saldo. |
 | R05 | Si un archivo se pierde, queda relacionado con otra orden o se sustituye sin conservar su original, faltaría documentación verificable de la atención. | Técnico | Amenaza | 2 | 3 | **6 — Rojo** | D6 | H12.2–H12.3, T071–T076 y T101: recibos y XML/PDF privados, vinculados y persistentes. |
 | R06 | Si el alojamiento no está disponible o la configuración contratada impide enviar correo, podrían fallar el acceso, la verificación y la recuperación de cuentas. | Tercero / adquisiciones | Amenaza | 2 | 3 | **6 — Rojo** | D4 | T009 y T101; Railway y SMTP son dependencias, pero no hay contratación ni proveedor SMTP acreditados. |
 | R07 | Si las copias no incluyen datos y archivos coherentes, no conservan las claves necesarias o no pueden restaurarse, una incidencia podría dejar información irrecuperable. | Técnico / tercero | Amenaza | 2 | 3 | **6 — Rojo** | D4 | T102 y [Respaldo y entrega](#respaldo-y-entrega): copia externa cifrada y restauración comprobable antes de entregar. |
-| R08 | Si un especialista parcial no está disponible en su bloque reservado, se retrasarían tareas dependientes aunque otros perfiles tengan horas libres. | Equipo | Amenaza | 2 | 3 | **6 — Rojo** | QSM | [Disponibilidad y carga](#disponibilidad-y-carga-por-sprint): una actividad por persona; D4 combina desarrollo y DevOps, sin duplicar su bolsa. |
+| R08 | Si un especialista parcial no está disponible en su bloque reservado, se retrasarían tareas dependientes aunque otros perfiles tengan horas libres. | Equipo | Amenaza | 2 | 3 | **6 — Rojo** | SM | [Disponibilidad y carga](#disponibilidad-y-carga-por-sprint): una actividad por persona; D4 desarrolla y prepara el despliegue dentro de su único puesto de Developer. |
 | R09 | Si las cotizaciones, el consumo o las condiciones de los servicios superan las provisiones, el costo de infraestructura podría exceder lo previsto. | Tercero / adquisiciones | Amenaza | 2 | 2 | **4 — Amarillo** | PO | [Infraestructura prevista](#infraestructura-y-operación-prevista): ₡85.000 son provisiones académicas, no cotizaciones. |
 | R10 | Si WhatsApp deja de estar disponible o un contacto recibido no se registra, podría perderse el seguimiento comercial de una atención sin cuenta. | Tercero / negocio | Amenaza | 2 | 2 | **4 — Amarillo** | PO | H01, T083 y T028: el formulario público prepara el mensaje; solo el registro de César o el portal guarda la solicitud. |
 | R11 | Si se incorpora información histórica incompleta como si estuviera confirmada o se asigna a una sede incorrecta, el historial sería poco confiable o visible para la cuenta equivocada. | Alcance / datos | Amenaza | 3 | 2 | **6 — Rojo** | PO | [Información histórica](#información-histórica), H09.4 y T053–T055: fuentes dispersas, datos desconocidos explícitos y clasificación por sede. |
@@ -3207,25 +3210,25 @@ Se ubican **12 riesgos: 11 amenazas y 1 oportunidad**. Hay nueve amenazas en roj
 
 ### Plan de Mitigación
 
-Las acciones AR01–AR12 identifican el seguimiento de riesgos dentro del backlog; **no son nuevas tareas T ni nuevos puntos de historia**. Detallan controles, revisiones o contingencias vinculados a trabajo ya previsto. La coordinación utiliza el 20% reservado y la ejecución técnica se contrasta con la bolsa del perfil y la tarea correspondiente. Si una respuesta requiere esfuerzo, recursos o costo adicionales, LT y PO deben documentar y tramitar ese cambio antes de incorporarlo a la línea de planificación.
+Las acciones AR01–AR12 identifican el seguimiento de riesgos dentro del backlog; **no son nuevas tareas T ni nuevos puntos de historia**. Detallan controles, revisiones o contingencias vinculados a trabajo ya previsto. La coordinación de los puestos técnicos utiliza su 20% reservado; SM dispone de su propia bolsa de facilitación. La ejecución técnica se contrasta con el perfil y la tarea correspondiente. Si una respuesta requiere esfuerzo, recursos o costo adicionales, D7 y PO deben documentar y tramitar ese cambio antes de incorporarlo a la línea de planificación.
 
 #### Respuesta prioritaria R02: margen de cierre
 
-- **Estrategia:** mitigar. **Dueño propuesto:** LT. QSM facilita el tratamiento del bloqueo y PO evalúa el efecto sobre compromisos.
+- **Estrategia:** mitigar. **Dueño propuesto:** D7. SM facilita el tratamiento del bloqueo y PO evalúa el efecto sobre compromisos.
 - **AR02 — Acción:** en cada Planning contrastar dependencias, disponibilidad por perfil y proyección de T104–T105 con los bloques de [Semana 6](#estimación-y-asignación-de-las-tareas). Registrar la espera o desviación en la tarjeta afectada; recalcular la secuencia después de cada bloqueo relevante y comprobar el impacto en el cierre. Utilizar apoyo competente solo cuando su bloque esté disponible y se conserve una actividad por persona.
 - **Disparador:** proyección de T105 posterior a la hora efectiva 320, o cualquier espera o desviación en la cadena crítica de cierre (que en P termina en la hora 320 de 320, sin margen libre) sin recuperación demostrada. Las horas libres de otro perfil no bastan para declarar resuelto el riesgo.
-- **Contingencia:** LT propone reasignación entre perfiles con competencia y disponibilidad comprobadas; QSM coordina desbloqueos y PO registra el efecto en costo, dependencias y entrega. Se vuelve a calcular antes de aceptar la solución.
+- **Contingencia:** D7 propone reasignación entre perfiles con competencia y disponibilidad comprobadas; SM coordina desbloqueos y PO registra el efecto en costo, dependencias y entrega. Se vuelve a calcular antes de aceptar la solución.
 - **Respaldo:** si no cabe en las bolsas existentes, presentar una decisión explícita sobre recursos o compromiso de entrega a quienes corresponda. El plazo de cinco sprints sigue siendo el objetivo; una solución que lo exceda se registra como desviación pendiente de decisión y no como cumplimiento.
 - **Vínculo al backlog:** seguimiento de las 105 tareas, especialmente T078, T079, T101, H06 (T022–T025) y T097/T103–T105, en sus sprints asignados. No se trasladan partes pendientes de páginas entre sprints.
 - **Revisión de referencia:** 23/09, 07/10, 21/10, 04/11 y 18/11 de 2026; adicionalmente, al aparecer un bloqueo. **Residual proyectado:** P2 × I3 = **6, rojo**; solo puede revisarse a la baja con una nueva secuencia comprobada.
 
 #### Respuesta prioritaria R01: decisiones del negocio
 
-- **Estrategia:** mitigar. **Dueño propuesto:** PO. Brian coordina las consultas y Jeremy registra respuestas, según el [Plan de Comunicaciones](#plan-de-comunicaciones).
+- **Estrategia:** mitigar. **Dueño propuesto:** Brian (SM). Jeremy (D7) prepara las consultas y alternativas; Brian da seguimiento con César (PO) y registra respuestas, según el [Plan de Comunicaciones](#plan-de-comunicaciones).
 - **AR01 — Acción:** preparar preguntas concretas antes de comenzar la tarea dependiente, indicando H/T, regla por confirmar, alternativas y fecha del bloque afectado. Mantener un registro de decisiones con consulta, respuesta, fecha y efecto. Proponer consultas y revisiones con César según su disponibilidad; las decisiones que falten continúan pendientes.
 - **Disparador:** una tarea llega al inicio de su bloque y necesita una decisión todavía no confirmada, o una respuesta modifica criterios que ya estaban planificados.
 - **Contingencia:** aclarar la consulta y coordinar otro contacto; avanzar únicamente en trabajo independiente ya autorizado y con capacidad disponible. Recalcular el efecto sobre la secuencia y activar R02 si se amenaza el cierre.
-- **Respaldo:** elevar la decisión pendiente y su efecto a César; si afecta la entrega académica, Brian y Jeremy registran la limitación y consultan la instrucción con la docente. El silencio no equivale a aprobación y una validación ficticia no sustituye la real.
+- **Respaldo:** SM comunica a César (PO) la decisión pendiente y su efecto; si afecta la entrega académica, Brian y Jeremy registran la limitación y consultan la instrucción con la docente. El silencio no equivale a aprobación y una validación ficticia no sustituye la real.
 - **Vínculo al backlog:** H01 y datos iniciales en S1; H09/H12 en S2; H07/H10 en S3; H05 en S4; H06, guía y aceptación T103–T105 en S5.
 - **Revisión de referencia:** las cinco fechas de cierre del plan y antes de cada tarea bloqueada. **Residual proyectado:** P2 × I3 = **6, rojo**; el plan no garantiza la disponibilidad de César.
 
@@ -3233,16 +3236,16 @@ Las acciones AR01–AR12 identifican el seguimiento de riesgos dentro del backlo
 
 | ID / acción | Estrategia y acción concreta vinculada al backlog | Disparador propuesto | Contingencia y respaldo |
 | --- | --- | --- | --- |
-| **R03 / AR03** | **Mitigar.** LT coordina con los ejecutores de T051–T052 y T089 casos de cuenta sin asociación, sede propia/ajena y asociación revocada. Comprobar consultas, acciones y descargas al aceptar H09/H12 en S2, H05 en S4 y H06 en S5; en S5, T095 (`0–24`) ejecuta la regresión de aislamiento sobre lo entregado en S1–S4 y T097 (`28–46`) comprueba también el aislamiento y permisos de H06 tras T025. | Una consulta, acción o descarga permite datos fuera del alcance autorizado. | Restringir la función afectada, corregir y repetir los casos antes de aceptar. Si persiste, mantener bloqueada su aceptación; no desactivar controles para entregar. |
+| **R03 / AR03** | **Mitigar.** D7 coordina con los ejecutores de T051–T052 y T089 casos de cuenta sin asociación, sede propia/ajena y asociación revocada. Comprobar consultas, acciones y descargas al aceptar H09/H12 en S2, H05 en S4 y H06 en S5; en S5, T095 (`0–24`) ejecuta la regresión de aislamiento sobre lo entregado en S1–S4 y T097 (`28–46`) comprueba también el aislamiento y permisos de H06 tras T025. | Una consulta, acción o descarga permite datos fuera del alcance autorizado. | Restringir la función afectada, corregir y repetir los casos antes de aceptar. Si persiste, mantener bloqueada su aceptación; no desactivar controles para entregar. |
 | **R04 / AR04** | **Mitigar.** D4 revisa T068–T070/T087 con pagos pendientes, rechazados, confirmados, referencias repetidas y correcciones. Comprobar que solo la confirmación real descuenta una vez y que el anticipo controla el inicio; T094/T096 verifican integración. | El mismo dinero reduce dos veces el saldo, un reporte pendiente lo modifica o se inicia trabajo sin el anticipo exigido. | Detener la confirmación afectada, contrastar con registros comprobados por César y corregir con motivo y trazabilidad. Si no se puede conciliar, conservar pendiente y bloquear aceptación de ese recorrido. |
 | **R05 / AR05** | **Mitigar.** D6 coordina T071–T076: archivo permitido, relación con orden/cliente, versión original y descarga autorizada. D4 comprueba persistencia tras reinicio/actualización en T101; T094 revisa integración. | Falta un original, la relación es incorrecta o el archivo no permanece o no puede descargarse con autorización. | Recuperar desde copia válida o fuente comprobable y verificar relaciones. Si no existe original recuperable, registrar la falta y solicitarlo; no inventar XML, PDF ni respuesta fiscal. |
 | **R06 / AR06** | **Mitigar.** D4 comprueba en T101 HTTPS, persistencia y envío real de prueba para T009/H04 desde el entorno de entrega. Revisar condiciones de Railway y del SMTP elegido antes de contratar; documentar configuración reproducible sin publicar secretos. | No se puede acceder al entorno, enviar verificación o completar recuperación en la comprobación. | Revisar configuración y soporte. Si no se recupera, evaluar otro alojamiento o SMTP compatible, exportando datos/archivos y repitiendo la aceptación; requiere decisión sobre costo. El correo de prueba local sirve para diagnóstico, no acredita entrega pública. |
 | **R07 / AR07** | **Mitigar.** D4 ejecutaría T102 con datos y archivos relacionados, copia externa cifrada y claves disponibles para el autorizado. Comprobar siete copias diarias/cuatro semanales y restaurar en entorno de prueba; verificar consultas y archivos antes de T104. | Falta una copia prevista, no se puede descifrar/restaurar o los registros y archivos recuperados no coinciden. | Usar la última copia íntegra, identificar el intervalo no recuperable y reconstruir solo con fuentes verificables. Si no hay copia válida, detener el uso de datos reales y la aceptación hasta resolver; el repositorio de código no sustituye el respaldo. |
-| **R08 / AR08** | **Mitigar.** QSM confirma los bloques con LT y cada perfil al preparar el sprint; mantener instrucciones y revisión cruzada en las tareas críticas. Contrastar especialmente D4/D6/LT y no duplicar la bolsa DevOps. | Un perfil no confirma su bloque o una ausencia impide iniciar una tarea dependiente. | Reasignar solo a una persona competente con horas libres comprobadas y recalcular. Si no existe sustitución factible, PO tramita el cambio de recursos/costo y se activa R02. |
+| **R08 / AR08** | **Mitigar.** SM confirma los bloques con D7 y cada perfil al preparar el sprint; mantener instrucciones y revisión cruzada en las tareas críticas. Contrastar especialmente D4/D6/D7 y no duplicar la disponibilidad de D4 para despliegue. | Un perfil no confirma su bloque o una ausencia impide iniciar una tarea dependiente. | Reasignar solo a una persona competente con horas libres comprobadas y recalcular. Si no existe sustitución factible, PO tramita el cambio de recursos/costo y se activa R02. |
 | **R09 / AR09** | **Mitigar.** PO y D4 contrastan plan, consumo, almacenamiento, SMTP, copia externa y dominio con las provisiones antes de contratar; registrar cotización, moneda, impuestos y límites. Revisar consumo al cerrar cada sprint. | Una oferta o proyección de consumo supera la provisión de su concepto o introduce un cargo no previsto. | Ajustar configuración sin perder requisitos y evaluar una oferta compatible. Si persiste, proponer uso justificado de contingencia o cambio presupuestario; no contratar ni presentar el gasto como autorizado. |
-| **R10 / AR10** | **Mitigar.** PO coordina la confirmación del número/textos; LT comprueba T083 en ambos dispositivos. T028 conserva los contactos recibidos; T098 comprueba el recorrido sin cuenta y la asociación posterior sin duplicar registros. | El enlace no abre el contacto correcto, el canal no está disponible o se detecta una atención recibida sin registro. | César coordinaría otro canal disponible y acordado; registrar el contacto al recuperar acceso. Si sigue bloqueado, mantener identificadas las atenciones pendientes de confirmar; no afirmar que el formulario público guardó una solicitud. |
-| **R11 / AR11** | **Mitigar.** PO coordina con César qué antecedentes incorporar. T053–T055 conservan fuente, datos desconocidos y clasificación; comprobar con T089 que una historia sin sede solo queda para César/cuenta principal hasta clasificarla. | Un dato sin fuente aparece confirmado, una sede no está comprobada o se duplica un antecedente. | Corregir con trazabilidad y volver a validar. Mientras no haya confirmación, conservar «No registrado»/«Fecha no registrada» y el acceso restringido; si no se resuelve, dejar el pendiente explícito sin fabricar información. |
-| **R12 / AR12** | **Mejorar la oportunidad.** UX prepara recorridos concretos de las páginas que se aceptan en cada sprint; PO solicita la revisión con César según disponibilidad. Documentar dificultades y mejoras dentro de los criterios existentes; T097 consolida la validación de uso. | César participa en una revisión y se identifica una mejora verificable que conserva funciones y reglas. | Incorporar la mejora solo si cabe en la tarea y se comprueba la DoD. Si no hay revisión o no se observa beneficio, mantener el diseño documentado y registrar la oportunidad pendiente; una función nueva requiere control de cambios. |
+| **R10 / AR10** | **Mitigar.** PO coordina la confirmación del número/textos; D7 comprueba T083 en ambos dispositivos. T028 conserva los contactos recibidos; T098 comprueba el recorrido sin cuenta y la asociación posterior sin duplicar registros. | El enlace no abre el contacto correcto, el canal no está disponible o se detecta una atención recibida sin registro. | César coordinaría otro canal disponible y acordado; registrar el contacto al recuperar acceso. Si sigue bloqueado, mantener identificadas las atenciones pendientes de confirmar; no afirmar que el formulario público guardó una solicitud. |
+| **R11 / AR11** | **Mitigar.** César (PO) decide qué antecedentes incorporar, con apoyo de D7 para revisar su clasificación. T053–T055 conservan fuente, datos desconocidos y clasificación; comprobar con T089 que una historia sin sede solo queda para César/cuenta principal hasta clasificarla. | Un dato sin fuente aparece confirmado, una sede no está comprobada o se duplica un antecedente. | Corregir con trazabilidad y volver a validar. Mientras no haya confirmación, conservar «No registrado»/«Fecha no registrada» y el acceso restringido; si no se resuelve, dejar el pendiente explícito sin fabricar información. |
+| **R12 / AR12** | **Mejorar la oportunidad.** UX prepara recorridos concretos de las páginas que se aceptan en cada sprint; UX coordina con César (PO) la revisión de uso dentro de su disponibilidad prevista. Documentar dificultades y mejoras dentro de los criterios existentes; T097 consolida la validación de uso. | César participa en una revisión y se identifica una mejora verificable que conserva funciones y reglas. | Incorporar la mejora solo si cabe en la tarea y se comprueba la DoD. Si no hay revisión o no se observa beneficio, mantener el diseño documentado y registrar la oportunidad pendiente; una función nueva requiere control de cambios. |
 
 #### Fechas de revisión y riesgo residual
 
@@ -3289,8 +3292,8 @@ Los tipos de acuerdo de esta tabla son **clasificaciones propuestas para el ejer
 | **Correo — R06/R09** | **Proveedor SMTP por seleccionar.** | Suscripción o consumo; condiciones y límites pendientes. | D4 comprueba envío/recepción de verificación y recuperación, remitente/dominio, límites, registros de fallos y soporte. PO contrasta la provisión de ₡5.000/mes; no se asigna marca ni cuota no documentada. | Documentar configuración y cambiar a otro SMTP compatible tras decisión de costo; repetir verificación/recuperación. Un cambio a API HTTPS requeriría revisar la solución documentada. |
 | **Copia externa — R07/R09** | **Proveedor o medio externo por definir**, bajo control de RYC. | Servicio de almacenamiento por suscripción/consumo, si se contrata; acuerdo pendiente. | D4 comprueba cifrado, acceso a claves, independencia del alojamiento, exportación y retención de siete copias diarias/cuatro semanales. Contrastar ₡5.000/mes. Los respaldos nativos no sustituyen la copia externa prevista; revisar su [retención oficial](https://docs.railway.com/enterprise/security). | Descargar/verificar copias y claves en otro medio autorizado, restaurar datos y archivos y comprobar retención antes de cancelar el anterior. |
 | **Dominio — R06/R09** | **Registrador y nombre por seleccionar.** | Registro/renovación anual; condiciones pendientes. | D4 comprueba control de DNS, acceso de RYC y renovación; PO contrasta ₡10.000/año. Verificar que el dominio pueda usarse con el alojamiento elegido. | Conservar acceso y configuración DNS; cambiar apuntamientos o tramitar transferencia cuando proceda según las condiciones del registrador. |
-| **Calendario — R02/R09** | **FullCalendar Standard**, elegido en Semana 3. | Licencia de software de terceros; Standard utiliza MIT. | LT verifica que las vistas Mes/Semana/Lista se implementen con los componentes Standard, versiones fijadas y avisos de licencia conservados. La [licencia oficial](https://fullcalendar.io/license) distingue Standard de Premium; no hay licencia Premium presupuestada. | Mantener reglas y datos de visitas en la aplicación y MySQL; sustituir el componente visual si fuera necesario mediante cambio estimado y nueva comprobación de H10. |
-| **Canal comercial — R10** | **WhatsApp**, canal ya previsto; número sujeto a confirmación de César. | Uso del servicio bajo sus condiciones; no se prevé contratación de API. | PO confirma número y contenido; LT comprueba enlace/mensaje en ambos dispositivos. César registra contactos recibidos; el enlace no ofrece garantía de entrega ni guarda una solicitud. | Acordar otro canal con César y mantener contactos, órdenes e historial en el sistema. No depender de la conversación para reconstruir el registro de atención. |
+| **Calendario — R02/R09** | **FullCalendar Standard**, elegido en Semana 3. | Licencia de software de terceros; Standard utiliza MIT. | D7 verifica que las vistas Mes/Semana/Lista se implementen con los componentes Standard, versiones fijadas y avisos de licencia conservados. La [licencia oficial](https://fullcalendar.io/license) distingue Standard de Premium; no hay licencia Premium presupuestada. | Mantener reglas y datos de visitas en la aplicación y MySQL; sustituir el componente visual si fuera necesario mediante cambio estimado y nueva comprobación de H10. |
+| **Canal comercial — R10** | **WhatsApp**, canal ya previsto; número sujeto a confirmación de César. | Uso del servicio bajo sus condiciones; no se prevé contratación de API. | PO confirma número y contenido; D7 comprueba enlace/mensaje en ambos dispositivos. César registra contactos recibidos; el enlace no ofrece garantía de entrega ni guarda una solicitud. | Acordar otro canal con César y mantener contactos, órdenes e historial en el sistema. No depender de la conversación para reconstruir el registro de atención. |
 
 ### Monitoreo y actualización de riesgos
 
@@ -3316,18 +3319,16 @@ Se aplica la guía de Semana 9, diapositivas 14 y 15 del archivo, numeradas 13 y
 
 | Persona o código | Función en las actas |
 | --- | --- |
-| PO — Product Owner/analista | Expone el objetivo, ordena el backlog y representa las decisiones sobre aceptación según los criterios y la DoD. |
-| QSM — Scrum Master y QA | Único Scrum Master del escenario: facilita ambos eventos, registra impedimentos y sigue las mejoras. |
-| LT, D1–D6 y UX — Developers | Representan al equipo técnico del Sprint 1; muestran las páginas, sus componentes y las comprobaciones. LT coordina la explicación técnica. |
-| César — dueño de RYC | Interesado representado en la Review para revisar el valor y las reglas del negocio; no participa en la Retrospective. |
-| Brian Rodríguez Pérez — Coordinación y seguimiento documental | Autor académico. Da seguimiento al alcance, la planificación y los compromisos. Verifica que las observaciones y solicitudes de cambio se reflejen en el expediente. |
-| Jeremy Rodríguez Esquivel — Registro de acuerdos y control documental de reuniones | Autor académico. Documenta resultados, acuerdos, observaciones y acciones de mejora. Contrasta las actas con el Product Backlog y la planificación. |
+| César Rodríguez Corrales — PO | Único Product Owner y dueño de RYC. Expone el objetivo, ordena el backlog y representa las decisiones de producto y aceptación. Participa en Review y Retrospective como miembro del Scrum Team; aporta el rol sin honorarios. |
+| Jeremy Rodríguez Esquivel — D7 | Developer. Explica la solución, implementa y revisa componentes y prepara la guía T103 y la evidencia para T104. También es autor académico; no ocupa otro puesto de liderazgo. |
+| Brian Rodríguez Pérez — SM | Único Scrum Master. Facilita eventos, ayuda a resolver impedimentos y registra acuerdos y mejoras. No programa ni ejecuta pruebas de QA; la evidencia técnica corresponde a sus ejecutores. También es autor académico. |
+| D1–D6 y UX — Developers del caso S1 | Muestran las páginas, componentes y comprobaciones con Jeremy; D4 se ocupa también del despliegue dentro de su trabajo de desarrollo. QA1 y QA2 participan cuando tienen trabajo asignado. |
 
-Se utilizan los [puestos y dedicaciones existentes](#puestos-experiencia-y-dedicación). QA2 no tiene trabajo asignado en S1 y no se añade como asistente de este caso. Brian y Jeremy participan en la representación con funciones académicas y documentales, fuera de los puestos profesionales del Scrum Team. Preparar estas actas no acredita que hayan realizado su revisión cruzada.
+Los [puestos y dedicaciones](#puestos-experiencia-y-dedicación) identifican a las mismas personas en tareas, reuniones y presupuesto. Brian y Jeremy están dentro del equipo profesional representado, en SM y D7, y no se contabilizan otra vez como asistentes externos. QA1 y QA2 no tienen trabajo asignado en S1 y no se añaden como asistentes de este caso. Preparar estas actas no acredita reuniones ni revisión cruzada realizadas.
 
 ### Acta de Sprint Review del Sprint 1
 
-**Fecha representada:** 23/09/2026, al finalizar S1. **Duración supuesta:** 60 minutos, dentro del máximo planificado de 2 h; César interviene en un bloque de 30 minutos. **Asistentes representados:** PO, QSM, LT, D1–D6, UX y César. **Participantes académicos de la representación:** Brian Rodríguez Pérez y Jeremy Rodríguez Esquivel. QSM facilita, PO registra las decisiones de producto y los Developers explican el incremento. En la representación académica, Brian da seguimiento al alcance, los compromisos y las observaciones. Jeremy documenta los resultados y su relación con el Product Backlog.
+**Fecha representada:** 23/09/2026, al finalizar S1. **Duración supuesta:** 60 minutos, dentro del máximo planificado de 2 h. **Asistentes representados:** César (PO), Brian (SM), Jeremy (D7), D1–D6 y UX. César participa como Product Owner durante el evento y registra las decisiones de producto; Jeremy y los demás Developers explican el incremento. Brian facilita y documenta resultados, acuerdos y su relación con el Product Backlog. Los roles no se contabilizan como personas adicionales.
 
 **Sprint Goal:** Habilitar la Landing, el acceso completo, Mi cuenta y los catálogos de César, con correo y entorno disponibles.
 
@@ -3364,7 +3365,7 @@ Los comentarios siguientes representan el punto de vista del rol de César a par
 
 ### Acta de Sprint Retrospective del Sprint 1
 
-**Fecha representada:** 23/09/2026, después de la Review. **Duración supuesta:** 45 minutos. **Asistentes representados del Scrum Team:** PO, QSM, LT, D1–D6 y UX. **Participantes académicos de la representación:** Brian Rodríguez Pérez y Jeremy Rodríguez Esquivel. QSM facilita. Brian verifica la trazabilidad de los compromisos y Jeremy documenta las mejoras y comprueba su incorporación al Sprint Backlog 2. **Formato:** Empezar, dejar de hacer y continuar (Start/Stop/Continue). Se examina el proceso sin atribuir culpas personales.
+**Fecha representada:** 23/09/2026, después de la Review. **Duración supuesta:** 45 minutos. **Asistentes representados del Scrum Team:** César (PO), Brian (SM), Jeremy (D7), D1–D6 y UX. Brian facilita y documenta las mejoras; Jeremy comprueba su trazabilidad y su incorporación al Sprint Backlog 2 con el equipo. César participa también como PO. **Formato:** Empezar, dejar de hacer y continuar (Start/Stop/Continue). Se examina el proceso sin atribuir culpas personales.
 
 #### Observaciones y seguimiento anterior
 
@@ -3384,11 +3385,11 @@ Las fechas son compromisos del **escenario S2, del 24/09 al 07/10/2026**. Las tr
 
 | Acción | Responsable | Fecha límite del escenario | Comprobación de cumplimiento |
 | --- | --- | --- | --- |
-| AM01 — Revisar la disponibilidad de componentes antes de iniciar H09 y H12. Contrastar tareas previas, bloques y reutilización. | LT | 24/09/2026, en Planning de S2. | Lista de ambas historias con todos sus componentes, sprint y dependencias; ningún componente necesario queda previsto después de la aceptación. Registrar cualquier bloqueo. |
-| AM02 — Registrar las decisiones de negocio de S2 y sus dudas con referencias H/T. Distinguir regla aprobada, supuesto y consulta pendiente. | PO | 25/09/2026 para el registro inicial; mantenerlo durante S2. | Cada decisión identifica origen, fecha, estado y efecto; los permisos por sede y el dinero confirmado conservan sus reglas. Una consulta sin respuesta sigue pendiente. |
-| AM03 — Revisar la evidencia y el estado de cada historia antes de la Review de S2. Separar resultados simulados, comprobaciones reales y pendientes. | QSM | 07/10/2026, antes de la Review de S2. | H09 y H12 tienen estado, criterios, componentes y evidencia identificada; PO puede justificar aceptación o rechazo sin declarar pruebas ni aprobaciones inexistentes. |
+| AM01 — Revisar la disponibilidad de componentes antes de iniciar H09 y H12. Contrastar tareas previas, bloques y reutilización. | Jeremy (D7) | 24/09/2026, en Planning de S2. | Lista de ambas historias con todos sus componentes, sprint y dependencias; ningún componente necesario queda previsto después de la aceptación. Registrar cualquier bloqueo. |
+| AM02 — Registrar las decisiones de negocio de S2 y sus dudas con referencias H/T. Distinguir regla aprobada, supuesto y consulta pendiente. | César (PO) | 25/09/2026 para el registro inicial; mantenerlo durante S2. | Cada decisión identifica origen, fecha, estado y efecto; los permisos por sede y el dinero confirmado conservan sus reglas. Una consulta sin respuesta sigue pendiente. |
+| AM03 — Revisar la evidencia y el estado de cada historia antes de la Review de S2. Separar resultados simulados, comprobaciones reales y pendientes. | Brian (SM), con evidencia de los ejecutores técnicos | 07/10/2026, antes de la Review de S2. | H09 y H12 tienen estado, criterios, componentes y evidencia identificada; PO puede justificar aceptación o rechazo sin declarar pruebas ni aprobaciones inexistentes. |
 
-**Seguimiento:** QSM comprueba estas tres acciones al preparar la Retrospective de S2. Una acción solo se cierra con su evidencia; si sigue pendiente, se explica el impedimento y se conserva su responsable. Son controles de planificación, calidad y coordinación dentro de las tareas y bolsas existentes; no se suman otra vez horas, puntos ni costos. La Review inspecciona el producto; la Retrospective mejora cómo se planifica y revisa el trabajo.
+**Seguimiento:** SM comprueba estas tres acciones al preparar la Retrospective de S2. Una acción solo se cierra con su evidencia; si sigue pendiente, se explica el impedimento y se conserva su responsable. Son controles de planificación, calidad y coordinación dentro de las tareas y bolsas existentes; no se suman otra vez horas, puntos ni costos. La Review inspecciona el producto; la Retrospective mejora cómo se planifica y revisa el trabajo.
 
 ---
 
@@ -3404,11 +3405,11 @@ La Fase 3 aplica la guía de las diapositivas 15 y 16 del archivo de Semana 10, 
 
 #### Flujo de gestión de cambios
 
-1. **Solicitud.** César, clientes, otras personas interesadas o integrantes del equipo pueden plantear una necesidad ante PO. QSM facilita su registro. Jeremy documenta ID, fecha, solicitante, descripción, justificación y referencias H/T. Brian comprueba su trazabilidad con el alcance y los compromisos.
-2. **Evaluación.** Los Developers identifican las historias, tareas, dependencias y controles de calidad afectados y estiman el esfuerzo. PO evalúa valor, alcance, efecto en el [Release Plan](#cronograma-de-entregas-release-plan) y costo con apoyo técnico. César aporta las necesidades y reglas del negocio. QSM facilita la revisión y coordina impedimentos. Se revisan seguridad y [riesgos de Semana 8](#matriz-de-riesgos). Cualquier cifra aún sin sustento queda pendiente de estimación.
+1. **Solicitud.** Clientes, otras personas interesadas o integrantes del equipo pueden plantear una necesidad ante César (PO), quien también puede proponer cambios del negocio. SM facilita su registro. Brian documenta ID, fecha, solicitante, descripción, justificación y referencias H/T. Jeremy comprueba su trazabilidad con el alcance y los compromisos.
+2. **Evaluación.** Los Developers identifican las historias, tareas, dependencias y controles de calidad afectados y estiman el esfuerzo. César (PO) evalúa valor, alcance, efecto en el [Release Plan](#cronograma-de-entregas-release-plan) y costo con apoyo técnico, y aporta las reglas del negocio. SM facilita la revisión y coordina impedimentos. Se revisan seguridad y [riesgos de Semana 8](#matriz-de-riesgos). Cualquier cifra aún sin sustento queda pendiente de estimación.
 3. **Decisión.** PO decide aprobar, diferir o rechazar y registra la justificación con el responsable y, cuando corresponda, el sprint previsto. PO incorpora y ordena los cambios aprobados en el [Product Backlog](#product-backlog-priorizado) con criterios de aceptación y referencias. PO y Developers revisan dependencias, capacidad, presupuesto y DoD antes de seleccionarlos para un Sprint Backlog.
 4. **Protección del Sprint Goal.** Las peticiones durante un sprint se registran y se evalúan para refinamiento. Si la necesidad es urgente, PO y Developers solo acuerdan un ajuste cuando el Sprint Goal y la DoD se pueden preservar, indicando qué trabajo se sustituiría y verificando capacidad e impacto. Si eso no es posible, la solicitud queda para una decisión posterior con su estado documentado.
-5. **Comunicación y seguimiento.** PO comunica la decisión y su efecto a los interesados según el [Plan de Comunicaciones](#plan-de-comunicaciones) y la lleva a la Sprint Review cuando corresponda. Jeremy registra fecha, fundamento, estado y referencias en el expediente. Brian comprueba que las decisiones aprobadas se reflejen en los apartados afectados. Una consulta pendiente de César conserva ese estado hasta recibir respuesta.
+5. **Comunicación y seguimiento.** PO comunica la decisión y su efecto a los interesados según el [Plan de Comunicaciones](#plan-de-comunicaciones) y la lleva a la Sprint Review cuando corresponda. Brian registra fecha, fundamento, estado y referencias en el expediente. Jeremy comprueba que las decisiones aprobadas se reflejen en los apartados afectados. Una consulta pendiente de César conserva ese estado hasta recibir respuesta.
 
 #### Solicitudes registradas
 
@@ -3426,18 +3427,18 @@ Los solicitantes y las decisiones corresponden a casos simulados con fecha de re
 
 ### Working Agreements
 
-Los acuerdos se aplican al escenario profesional según la [DoD y los criterios de aceptación](#criterios-de-terminación-y-aceptación), los [Sprint Backlogs](#sprints-y-sprint-backlogs) y los canales de Semana 7. Brian y Jeremy dan seguimiento documental conforme a sus [funciones académicas](#roles-de-la-simulación).
+Los acuerdos se aplican al escenario profesional según la [DoD y los criterios de aceptación](#criterios-de-terminación-y-aceptación), los [Sprint Backlogs](#sprints-y-sprint-backlogs) y los canales de Semana 7. Brian y Jeremy dan seguimiento documental como autores y desde sus [roles SM y D7](#roles-de-la-simulación).
 
 | ID | Tema | Acuerdo verificable |
 | --- | --- | --- |
 | WA-01 | Comunicación y decisiones | Registrar el mismo día las decisiones, los cambios y los bloqueos en el expediente o la tarjeta que corresponda, con fecha, responsable y referencias H/T. Resumir en el expediente las conversaciones que cambien requisitos o compromisos. |
-| WA-02 | Daily y ausencias | Participar en el Daily de hasta 15 minutos cuando haya trabajo activo. Si un integrante no puede asistir, avisa al equipo y deja en el tablero su avance, siguiente paso y bloqueos en la misma jornada. QSM consulta en privado ante ausencias repetidas. |
-| WA-03 | Impedimentos | Registrar el bloqueo en la tarjeta el mismo día, con causa, impacto y siguiente acción. Avisar a QSM y escalar si sigue abierto tras un día hábil, según el Plan de Comunicaciones. Comunicar en la misma jornada cualquier amenaza a la DoD, el presupuesto o el cierre. |
+| WA-02 | Daily y ausencias | Participar en el Daily de hasta 15 minutos cuando haya trabajo activo. Si un integrante no puede asistir, avisa al equipo y deja en el tablero su avance, siguiente paso y bloqueos en la misma jornada. SM consulta en privado ante ausencias repetidas. |
+| WA-03 | Impedimentos | Registrar el bloqueo en la tarjeta el mismo día, con causa, impacto y siguiente acción. Avisar a SM y escalar si sigue abierto tras un día hábil, según el Plan de Comunicaciones. Comunicar en la misma jornada cualquier amenaza a la DoD, el presupuesto o el cierre. |
 | WA-04 | Definition of Done | Antes de mover una historia a Hecho, comprobar criterios de aceptación, integración, pruebas, permisos y demás requisitos de la DoD. Adjuntar a la tarjeta la evidencia y el resultado de la revisión. |
 | WA-05 | Revisión técnica | Solicitar revisión de otro profesional antes de integrar cambios. Dejar constancia del revisor y resolver las observaciones que bloqueen la aceptación antes de integrar. |
-| WA-06 | Responsabilidades Scrum | Registrar quién resolvió cada decisión. PO responde por valor y prioridad, los Developers deciden la solución técnica y responden por la calidad, y QSM facilita el proceso y da seguimiento a impedimentos. |
-| WA-07 | Resolución colaborativa | Exponer el desacuerdo con hechos observables, criterios verificables y su efecto en el Sprint Goal. Escuchar las alternativas y registrar la opción acordada. QSM facilita el diálogo en un día hábil del escenario cuando haga falta. |
-| WA-08 | Escalamiento | Si el diálogo no resuelve el desacuerdo, QSM canaliza los temas técnicos a Developers con apoyo de LT y los de alcance o prioridad a PO. Registrar alternativas y responsable. Si falta PO o una confirmación de César, conservar la decisión pendiente y avanzar solo en trabajo independiente autorizado. |
+| WA-06 | Responsabilidades Scrum | Registrar quién resolvió cada decisión. PO responde por valor y prioridad, los Developers deciden la solución técnica y responden por la calidad, y SM facilita el proceso y da seguimiento a impedimentos. |
+| WA-07 | Resolución colaborativa | Exponer el desacuerdo con hechos observables, criterios verificables y su efecto en el Sprint Goal. Escuchar las alternativas y registrar la opción acordada. SM facilita el diálogo en un día hábil del escenario cuando haga falta. |
+| WA-08 | Escalamiento | Si el diálogo no resuelve el desacuerdo, SM canaliza los temas técnicos a Developers con apoyo de D7 y los de alcance o prioridad a PO. Registrar alternativas y responsable. Si falta una decisión de César (PO), conservar la decisión pendiente y avanzar solo en trabajo independiente autorizado. |
 | WA-09 | Control de cambios | Registrar una solicitud con ID y evaluar su impacto antes de modificar alcance, plazo o costo. PO deja constancia de la decisión y todo ajuste de sprint se acuerda con Developers protegiendo el Sprint Goal. |
 | WA-10 | Mejora continua | Revisar los acuerdos en cada Retrospective prevista y registrar de una a tres mejoras con responsable, fecha y evidencia esperada. En la siguiente Retrospective, comprobar su estado y documentar los impedimentos abiertos. |
 
@@ -3445,9 +3446,9 @@ Los acuerdos se aplican al escenario profesional según la [DoD y los criterios 
 
 Cada persona expresa simultáneamente su apoyo de 0 a 5. Una valoración de 0 o 1 requiere discutir la objeción y preguntar qué permitiría aumentar el apoyo. Un 2 deja la decisión abierta a discusión. Con al menos 3 de todas las personas, el acuerdo puede cerrarse en el escenario.
 
-Las puntuaciones son propuestas para la simulación académica. La ratificación efectiva requiere que Brian y Jeremy revisen los acuerdos y expresen su conformidad. La tabla deja constancia exclusiva de la aprobación simulada.
+Las puntuaciones representan únicamente el apoyo supuesto de Jeremy (D7) y Brian (SM). No acreditan una votación de los otros integrantes ni la aprobación real de César (PO). La revisión y conformidad de los autores sobre el expediente siguen pendientes; aplicar los acuerdos al Scrum Team requeriría el apoyo de todos sus miembros.
 
-| Acuerdo | Brian | Jeremy | Resultado del caso |
+| Acuerdo | Brian (SM) | Jeremy (D7) | Resultado de los dos roles en el caso |
 |---|---:|---:|---|
 | WA-01 | 5 | 5 | Aprobado (simulado) |
 | WA-02 | 4 | 4 | Aprobado (simulado) |
@@ -3464,6 +3465,6 @@ WA-01, WA-04, WA-06 y WA-09 obtienen 5 de ambos en el caso porque fijan cómo ra
 
 #### Seguimiento de los acuerdos
 
-En las Retrospectives previstas, QSM facilitaría la revisión de tarjetas con impedimentos y ausencias, decisiones con referencias, comprobaciones de la DoD y revisiones técnicas, y solicitudes CR con su resolución. El equipo contrastaría esas evidencias con los acuerdos y seleccionaría de una a tres mejoras para el Sprint Backlog siguiente. Brian seguiría los compromisos y Jeremy documentaría cada acuerdo revisado, la acción, su responsable, fecha y comprobación.
+En las Retrospectives previstas, SM facilitaría la revisión de tarjetas con impedimentos y ausencias, decisiones con referencias, comprobaciones de la DoD y revisiones técnicas, y solicitudes CR con su resolución. El equipo contrastaría esas evidencias con los acuerdos y seleccionaría de una a tres mejoras para el Sprint Backlog siguiente. Jeremy seguiría los compromisos y Brian documentaría cada acuerdo revisado, la acción, su responsable, fecha y comprobación.
 
 La [Retrospective de S1 de Semana 9](#acta-de-sprint-retrospective-del-sprint-1) sirve como referencia para ese seguimiento con AM01–AM03. Sus resultados pertenecen al cierre simulado de S1. La revisión de los acuerdos de Semana 10 queda prevista para las Retrospectives futuras del escenario.
