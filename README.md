@@ -8,6 +8,7 @@ Sede Regional San Carlos
 | Curso       | Administración de Proyectos Informáticos      |
 | Proyecto    | Sistema de Gestión para RYC Control de Plagas |
 | Profesora   | Yesenia Calvo Araya                           |
+| Profesor    | Deiver Cubero Molina                          |
 
 **Integrantes**
 
@@ -1971,7 +1972,8 @@ T094 — Cobros/documentos y T098 — Continuidad se completan en S4; T103 — G
 **Curso:** Administración de Proyectos Informáticos (ISW-912)
 **Integrantes:** Brian Rodríguez Pérez y Jeremy Rodríguez Esquivel
 **Universidad Técnica Nacional — Sede Regional San Carlos**
-**Profesora:** Yesenia Calvo Araya
+**Profesora:** Yesenia Calvo Araya\
+**Profesor:** Deiver Cubero Molina
 
 Las historias de usuario describen las funcionalidades y el comportamiento esperado del sistema desde la perspectiva de las personas que interactúan con él: César Rodríguez Corrales como administrador y operador técnico, y los clientes particulares o empresariales que contratan los servicios de control de plagas.
 
